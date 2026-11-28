@@ -45,15 +45,15 @@ export const KITS = [
     temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.' },
   { id: 'ciencia', link: LINK_CIENCIA, titulo: 'Espaço e Ciência', cor: '#364fc7', capa: 'espaco', baralhos: 10, atividades: 283,
     temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História e Pedras e Minerais.' },
-  { id: 'mundo', link: LINK_MUNDO, titulo: 'Volta ao Mundo', cor: '#0c8599', capa: 'paises', baralhos: 12, atividades: 264,
-    temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos e Rios e Lagos.' },
+  { id: 'mundo', link: LINK_MUNDO, titulo: 'Volta ao Mundo', cor: '#0c8599', capa: 'paises', baralhos: 13, atividades: 293,
+    temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos e Estádios do Mundo.' },
   { id: 'brasil', link: LINK_BRASIL, titulo: 'Brasil', cor: '#2f9e44', capa: 'fauna-brasil', baralhos: 7, atividades: 219,
     temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).' },
   { id: 'mitologia', link: LINK_MITOLOGIA, titulo: 'Mitologia', cor: '#e67700', capa: 'grega', baralhos: 4, atividades: 108,
     temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.' },
 ]
 
-export const COMPLETA = { baralhos: 69, atividades: 1891 }
+export const COMPLETA = { baralhos: 70, atividades: 1920 }
 
 export const MATERIAIS = [
   ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
@@ -78,7 +78,7 @@ export const FAQ = [
   ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
   ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
   ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
-  ['O que tem de novo?', '28/11/2026: baralho novo de Trunfo no Kit Veículos e Máquinas: Helicópteros Militares, com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
+  ['O que tem de novo?', '28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas) e Estádios do Mundo (Kit Volta ao Mundo), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
   ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
 ]
 
