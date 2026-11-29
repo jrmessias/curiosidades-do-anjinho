@@ -39,8 +39,8 @@ export const KITS = [
     temas: 'Dinossauros, Pré-Históricos e Animais Extintos.' },
   { id: 'fundo-do-mar', link: LINK_FUNDO_DO_MAR, titulo: 'Fundo do Mar', cor: '#1971c2', capa: 'tubaroes', baralhos: 5, atividades: 140,
     temas: 'Tubarões, Vida Marinha, Peixes, Mamíferos Marinhos, Crustáceos e Moluscos.' },
-  { id: 'bichos', link: LINK_BICHOS, titulo: 'Bichos do Mundo', cor: '#2b8a3e', capa: 'felinos', baralhos: 16, atividades: 451,
-    temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico e Antártida.' },
+  { id: 'bichos', link: LINK_BICHOS, titulo: 'Bichos do Mundo', cor: '#2b8a3e', capa: 'felinos', baralhos: 17, atividades: 479,
+    temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico, Antártida e Raças de Gatos.' },
   { id: 'veiculos', link: LINK_VEICULOS, titulo: 'Veículos e Máquinas', cor: '#c92a2a', capa: 'carros', baralhos: 12, atividades: 339,
     temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.' },
   { id: 'ciencia', link: LINK_CIENCIA, titulo: 'Espaço e Ciência', cor: '#364fc7', capa: 'espaco', baralhos: 13, atividades: 366,
@@ -53,7 +53,7 @@ export const KITS = [
     temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.' },
 ]
 
-export const COMPLETA = { baralhos: 73, atividades: 2003 }
+export const COMPLETA = { baralhos: 74, atividades: 2031 }
 
 export const MATERIAIS = [
   ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
@@ -78,7 +78,7 @@ export const FAQ = [
   ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
   ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
   ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
-  ['O que tem de novo?', '28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
+  ['O que tem de novo?', '29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
   ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
 ]
 
