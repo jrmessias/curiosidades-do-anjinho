@@ -11,6 +11,7 @@ export const LINK_CIENCIA = 'https://pay.cakto.com.br/34snswt_1380420'
 export const LINK_MUNDO = 'https://pay.cakto.com.br/36sehhw_1380423'
 export const LINK_BRASIL = 'https://pay.cakto.com.br/36fipda_1380426'
 export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
+export const LINK_CORPO = '#cakto-corpo'  // TODO: link da Cakto do Kit Corpo Humano
 export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
 
 // checklists: 4 pacotes (PRECO_PACOTE_CHK cada) ou o Checklists Completo
@@ -43,17 +44,19 @@ export const KITS = [
     temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico, Antártida e Raças de Gatos.' },
   { id: 'veiculos', link: LINK_VEICULOS, titulo: 'Veículos e Máquinas', cor: '#c92a2a', capa: 'carros', baralhos: 12, atividades: 339,
     temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.' },
-  { id: 'ciencia', link: LINK_CIENCIA, titulo: 'Espaço e Ciência', cor: '#364fc7', capa: 'espaco', baralhos: 13, atividades: 369,
-    temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza e Corpo Humano.' },
+  { id: 'ciencia', link: LINK_CIENCIA, titulo: 'Espaço e Ciência', cor: '#364fc7', capa: 'espaco', baralhos: 12, atividades: 338,
+    temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos e Fenômenos da Natureza.' },
   { id: 'mundo', link: LINK_MUNDO, titulo: 'Volta ao Mundo', cor: '#0c8599', capa: 'paises', baralhos: 13, atividades: 293,
     temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos e Estádios do Mundo.' },
   { id: 'brasil', link: LINK_BRASIL, titulo: 'Brasil', cor: '#2f9e44', capa: 'fauna-brasil', baralhos: 7, atividades: 219,
     temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).' },
   { id: 'mitologia', link: LINK_MITOLOGIA, titulo: 'Mitologia', cor: '#e67700', capa: 'grega', baralhos: 4, atividades: 108,
     temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.' },
+  { id: 'corpo', link: LINK_CORPO, titulo: 'Corpo Humano', cor: '#c62828', capa: 'corpo-humano', baralhos: 1, atividades: 32,
+    temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso e órgãos em detalhe.' },
 ]
 
-export const COMPLETA = { baralhos: 74, atividades: 2034 }
+export const COMPLETA = { baralhos: 74, atividades: 2035 }
 
 export const MATERIAIS = [
   ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
@@ -78,7 +81,7 @@ export const FAQ = [
   ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
   ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
   ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
-  ['O que tem de novo?', '29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. E o Atlas do Corpo Humano, no Kit Espaço e Ciência: 10 páginas com os sistemas do corpo, mais o esqueleto com o nome de cada osso, inteiro e em 6 partes (crânio, coluna, tórax, braço e mão, quadril e perna, pé). Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
+  ['O que tem de novo?', '29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. E o novo Kit Corpo Humano, com o Trunfo Corpo Humano e o Atlas do Corpo Humano: 10 páginas com os sistemas do corpo, mais o esqueleto com o nome de cada osso, inteiro e em 6 partes, e 9 páginas de órgãos em detalhe. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
   ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
 ]
 
