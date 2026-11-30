@@ -162,7 +162,7 @@ export const FAQ = [
     // '<li><b>30/11/2026:</b> <b>Árvores do Mundo</b> no Kit Espaço e Ciência. Todos os baralhos ganharam uma carta de apresentação e uma carta que explica como comparar os números.</li>' +
     // '<li><b>29/11/2026:</b> <b>Raças de Gatos</b> no Kit Bichos do Mundo. E o novo <b>Kit Corpo Humano</b>: Trunfo Corpo Humano e Atlas do Corpo Humano, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês comparando o bebê com frutas.</li>' +
     // '<li><b>28/11/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b> e <b>Fenômenos da Natureza</b> (Kit Espaço e Ciência).</li>' +
-    '<li><b>27/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li></ul>' +
+    '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li></ul>' +
     '<p>Cada baralho novo vem com todas as atividades do tema.</p>'],
 ]
 
