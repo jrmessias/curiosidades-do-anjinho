@@ -52,11 +52,11 @@ export const KITS = [
     temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).' },
   { id: 'mitologia', link: LINK_MITOLOGIA, titulo: 'Mitologia', cor: '#e67700', capa: 'grega', baralhos: 4, atividades: 108,
     temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.' },
-  { id: 'corpo', link: LINK_CORPO, titulo: 'Corpo Humano', cor: '#c62828', capa: 'corpo-humano', baralhos: 1, atividades: 32,
-    temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso e órgãos em detalhe.' },
+  { id: 'corpo', link: LINK_CORPO, titulo: 'Corpo Humano', cor: '#c62828', capa: 'corpo-humano', baralhos: 1, atividades: 33,
+    temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe e gestação mês a mês.' },
 ]
 
-export const COMPLETA = { baralhos: 74, atividades: 2035 }
+export const COMPLETA = { baralhos: 74, atividades: 2036 }
 
 export const MATERIAIS = [
   ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
@@ -81,7 +81,7 @@ export const FAQ = [
   ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
   ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
   ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
-  ['O que tem de novo?', '29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. E o novo Kit Corpo Humano, com o Trunfo Corpo Humano e o Atlas do Corpo Humano: 10 páginas com os sistemas do corpo, mais o esqueleto com o nome de cada osso, inteiro e em 6 partes, e 9 páginas de órgãos em detalhe. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
+  ['O que tem de novo?', '29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. E o novo Kit Corpo Humano, com o Trunfo Corpo Humano e o Atlas do Corpo Humano: 10 páginas com os sistemas do corpo, mais o esqueleto com o nome de cada osso, inteiro e em 6 partes, e 11 páginas de órgãos em detalhe (inclusive o sistema reprodutor), e a gestação mês a mês comparando o bebê com frutas. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
   ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
 ]
 
