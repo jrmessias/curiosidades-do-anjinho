@@ -74,7 +74,8 @@ function Pergunta({ q, r }) {
         {aberta && (
           <motion.div className="resp" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}>
-            <p>{r}</p>
+            {/* resposta do FAQ aceita HTML (texto fixo do dados.js, nao vem de usuario) */}
+            <div className="resp-html" dangerouslySetInnerHTML={{ __html: r }} />
           </motion.div>
         )}
       </AnimatePresence>
@@ -226,7 +227,7 @@ export default function App() {
               <motion.div className="rotulo" variants={item}>Melhor oferta</motion.div>
               <motion.h2 variants={item}>Coleção Completa</motion.h2>
               <ul>
-                <motion.li variants={item}><b>Os 8 kits</b> em um só pedido</motion.li>
+                <motion.li variants={item}><b>Os 9 kits</b> em um só pedido</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
