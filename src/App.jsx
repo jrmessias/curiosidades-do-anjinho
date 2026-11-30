@@ -74,7 +74,8 @@ function Pergunta({ q, r }) {
         {aberta && (
           <motion.div className="resp" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}>
-            <p>{r}</p>
+            {/* resposta do FAQ aceita HTML (texto fixo do dados.js, nao vem de usuario) */}
+            <div className="resp-html" dangerouslySetInnerHTML={{ __html: r }} />
           </motion.div>
         )}
       </AnimatePresence>

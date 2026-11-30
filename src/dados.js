@@ -32,75 +32,164 @@ export const WHATSAPP_MSG = 'Olá! Vim pelo site Curiosidades do Anjinho e quero
 export const WEB3FORMS_KEY = 'f4bf7a1b-e8eb-443b-9761-b91c024ffcf6'
 // =================================================
 
-export const brl = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: Number.isInteger(v) ? 0 : 2 })
+export const brl = (v) => v.toLocaleString('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+    minimumFractionDigits: Number.isInteger(v) ? 0 : 2
+})
 
 // Numeros de contar() em marketing/gerar.py (26/11/2026). Atualize aqui quando entrar baralho ou material novo.
 export const KITS = [
-  { id: 'dinossauros', link: LINK_DINOSSAUROS, titulo: 'Dinossauros', cor: '#5f3dc4', capa: 'dinossauros', baralhos: 3, atividades: 87,
-    temas: 'Dinossauros, Pré-Históricos e Animais Extintos.' },
-  { id: 'fundo-do-mar', link: LINK_FUNDO_DO_MAR, titulo: 'Fundo do Mar', cor: '#1971c2', capa: 'tubaroes', baralhos: 5, atividades: 140,
-    temas: 'Tubarões, Vida Marinha, Peixes, Mamíferos Marinhos, Crustáceos e Moluscos.' },
-  { id: 'bichos', link: LINK_BICHOS, titulo: 'Bichos do Mundo', cor: '#2b8a3e', capa: 'felinos', baralhos: 17, atividades: 479,
-    temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico, Antártida e Raças de Gatos.' },
-  { id: 'veiculos', link: LINK_VEICULOS, titulo: 'Veículos e Máquinas', cor: '#c92a2a', capa: 'carros', baralhos: 12, atividades: 339,
-    temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.' },
-  { id: 'ciencia', link: LINK_CIENCIA, titulo: 'Espaço e Ciência', cor: '#364fc7', capa: 'espaco', baralhos: 13, atividades: 365,
-    temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza e Árvores do Mundo.' },
-  { id: 'mundo', link: LINK_MUNDO, titulo: 'Volta ao Mundo', cor: '#0c8599', capa: 'paises', baralhos: 13, atividades: 293,
-    temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos e Estádios do Mundo.' },
-  { id: 'brasil', link: LINK_BRASIL, titulo: 'Brasil', cor: '#2f9e44', capa: 'fauna-brasil', baralhos: 7, atividades: 219,
-    temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).' },
-  { id: 'mitologia', link: LINK_MITOLOGIA, titulo: 'Mitologia', cor: '#e67700', capa: 'grega', baralhos: 4, atividades: 108,
-    temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.' },
-  { id: 'corpo', link: LINK_CORPO, titulo: 'Corpo Humano', cor: '#c62828', capa: 'corpo-humano', baralhos: 1, atividades: 33,
-    temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe e gestação mês a mês.' },
+    {
+        id: 'dinossauros',
+        link: LINK_DINOSSAUROS,
+        titulo: 'Dinossauros',
+        cor: '#5f3dc4',
+        capa: 'dinossauros',
+        baralhos: 3,
+        atividades: 87,
+        temas: 'Dinossauros, Pré-Históricos e Animais Extintos.'
+    },
+    {
+        id: 'fundo-do-mar',
+        link: LINK_FUNDO_DO_MAR,
+        titulo: 'Fundo do Mar',
+        cor: '#1971c2',
+        capa: 'tubaroes',
+        baralhos: 5,
+        atividades: 140,
+        temas: 'Tubarões, Vida Marinha, Peixes, Mamíferos Marinhos, Crustáceos e Moluscos.'
+    },
+    {
+        id: 'bichos',
+        link: LINK_BICHOS,
+        titulo: 'Bichos do Mundo',
+        cor: '#2b8a3e',
+        capa: 'felinos',
+        baralhos: 17,
+        atividades: 479,
+        temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico, Antártida e Raças de Gatos.'
+    },
+    {
+        id: 'veiculos',
+        link: LINK_VEICULOS,
+        titulo: 'Veículos e Máquinas',
+        cor: '#c92a2a',
+        capa: 'carros',
+        baralhos: 12,
+        atividades: 339,
+        temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.'
+    },
+    {
+        id: 'ciencia',
+        link: LINK_CIENCIA,
+        titulo: 'Espaço e Ciência',
+        cor: '#364fc7',
+        capa: 'espaco',
+        baralhos: 13,
+        atividades: 365,
+        temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza e Árvores do Mundo.'
+    },
+    {
+        id: 'mundo',
+        link: LINK_MUNDO,
+        titulo: 'Volta ao Mundo',
+        cor: '#0c8599',
+        capa: 'paises',
+        baralhos: 13,
+        atividades: 293,
+        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos e Estádios do Mundo.'
+    },
+    {
+        id: 'brasil',
+        link: LINK_BRASIL,
+        titulo: 'Brasil',
+        cor: '#2f9e44',
+        capa: 'fauna-brasil',
+        baralhos: 7,
+        atividades: 219,
+        temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).'
+    },
+    {
+        id: 'mitologia',
+        link: LINK_MITOLOGIA,
+        titulo: 'Mitologia',
+        cor: '#e67700',
+        capa: 'grega',
+        baralhos: 4,
+        atividades: 108,
+        temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.'
+    },
+    {
+        id: 'corpo',
+        link: LINK_CORPO,
+        titulo: 'Corpo Humano',
+        cor: '#c62828',
+        capa: 'corpo-humano',
+        baralhos: 1,
+        atividades: 33,
+        temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe e gestação mês a mês.'
+    },
 ]
 
-export const COMPLETA = { baralhos: 75, atividades: 2063 }
+export const COMPLETA = {baralhos: 75, atividades: 2063}
 
 export const MATERIAIS = [
-  ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
-  ['trilha', 'Trilha', 'Tabuleiro com desafios e cartas.', 'Tabuleiro de trilha com dinossauros'],
-  ['quiz', 'Quiz', 'Perguntas com resposta no pé da carta.', 'Cartas de quiz com perguntas sobre dinossauros'],
-  ['domino', 'Dominó', 'Junte cada nome à sua figura.', 'Peças de dominó com nome e foto'],
-  ['poster', 'Pôster', 'Para pendurar no quarto.', 'Pôster com os dinossauros por grupo'],
-  ['memoria', 'Memória', 'Junte cada foto ao seu nome.', 'Jogo da memória de dinossauros'],
+    ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
+    ['trilha', 'Trilha', 'Tabuleiro com desafios e cartas.', 'Tabuleiro de trilha com dinossauros'],
+    ['quiz', 'Quiz', 'Perguntas com resposta no pé da carta.', 'Cartas de quiz com perguntas sobre dinossauros'],
+    ['domino', 'Dominó', 'Junte cada nome à sua figura.', 'Peças de dominó com nome e foto'],
+    ['poster', 'Pôster', 'Para pendurar no quarto.', 'Pôster com os dinossauros por grupo'],
+    ['memoria', 'Memória', 'Junte cada foto ao seu nome.', 'Jogo da memória de dinossauros'],
 ]
 
 export const PASSOS = [
-  ['Escolha o tema', 'Seus filhos amam dinossauros? Carros? Espaço? Cada kit reúne os baralhos e as atividades de um tema.'],
-  ['Imprima em casa', 'Você recebe os PDFs na hora, no e-mail. Imprima em papel comum ou mais grosso e recorte junto com as crianças.'],
-  ['Joguem juntos', 'Uma rodada de Trunfo depois do jantar, um bingo no fim de semana, um quiz na viagem. Curiosidade que vira conversa.'],
+    ['Escolha o tema', 'Seus filhos amam dinossauros? Carros? Espaço? Cada kit reúne os baralhos e as atividades de um tema.'],
+    ['Imprima em casa', 'Você recebe os PDFs na hora, no e-mail. Imprima em papel comum ou mais grosso e recorte junto com as crianças.'],
+    ['Joguem juntos', 'Uma rodada de Trunfo depois do jantar, um bingo no fim de semana, um quiz na viagem. Curiosidade que vira conversa.'],
 ]
 
 export const FAQ = [
-  ['Como recebo os materiais?', 'Logo depois do pagamento você recebe o acesso por e-mail. Os arquivos são PDFs prontos para baixar e imprimir.'],
-  ['Preciso de impressora especial?', 'Não. Uma impressora comum em papel A4 resolve. Para as cartas durarem mais, use papel mais grosso (180 g) ou plastifique. Você também pode imprimir numa copiadora.'],
-  ['Para qual idade é indicado?', 'A partir de 6 anos. Os menores brincam de bingo, memória e dominó com a ajuda de um adulto. Os maiores jogam Trunfo, quiz e trilha sozinhos ou com a família, e muitos adultos entram no jogo também.'],
-  ['Posso imprimir mais de uma vez?', 'Sim. Imprima quantas vezes quiser para uso da sua família, por exemplo se uma carta rasgar ou se chegar um irmão.'],
-  ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
-  ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
-  ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
-  ['O que tem de novo?', '30/11/2026: baralho novo de Trunfo no Kit Espaço e Ciência: Árvores do Mundo, com todas as atividades do tema. E todos os baralhos ganharam uma carta de apresentação e uma carta que explica como comparar os números. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 29/11/2026: baralho novo de Trunfo no Kit Bichos do Mundo: Raças de Gatos, com todas as atividades do tema. E o novo Kit Corpo Humano, com o Trunfo Corpo Humano e o Atlas do Corpo Humano: 10 páginas com os sistemas do corpo, mais o esqueleto com o nome de cada osso, inteiro e em 6 partes, e 11 páginas de órgãos em detalhe (inclusive o sistema reprodutor), e a gestação mês a mês comparando o bebê com frutas. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 28/11/2026: baralhos novos de Trunfo: Helicópteros Militares (Kit Veículos e Máquinas), Estádios do Mundo (Kit Volta ao Mundo), Elementos Químicos, Fenômenos da Natureza e Corpo Humano (Kit Espaço e Ciência), cada um com todas as atividades do tema. Quem tem o kit ou a Coleção Completa recebe sem pagar de novo. 27/11/2026: 5 baralhos novos de Trunfo, cada um com todas as atividades do tema. Kit Veículos e Máquinas: Caças e Aviões Militares e Navios de Guerra. Kit Volta ao Mundo: Rios e Lagos. Kit Espaço e Ciência: Pedras e Minerais. Kit Brasil: Jiu-Jítsu Infantil. E 19 checklists novos, agora vendidos em 4 pacotes ou no Checklists Completo. Quem já comprou recebe tudo sem pagar de novo.'],
-  ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
+    ['Como recebo os materiais?', 'Logo depois do pagamento você recebe o acesso por e-mail. Os arquivos são PDFs prontos para baixar e imprimir.'],
+    ['Preciso de impressora especial?', 'Não. Uma impressora comum em papel A4 resolve. Para as cartas durarem mais, use papel mais grosso (180 g) ou plastifique. Você também pode imprimir numa copiadora.'],
+    ['Para qual idade é indicado?', 'A partir de 6 anos. Os menores brincam de bingo, memória e dominó com a ajuda de um adulto. Os maiores jogam Trunfo, quiz e trilha sozinhos ou com a família, e muitos adultos entram no jogo também.'],
+    ['Posso imprimir mais de uma vez?', 'Sim. Imprima quantas vezes quiser para uso da sua família, por exemplo se uma carta rasgar ou se chegar um irmão.'],
+    ['Os dados das cartas são reais?', 'Sim. Tamanhos, pesos, populações e datas vêm de fontes confiáveis, e cada carta traz uma curiosidade.'],
+    ['Vai ter material novo?', 'Sim. A coleção não para de crescer: entram novos baralhos e atividades. Quem tem a Coleção Completa recebe as novidades sem pagar de novo. Os checklists, vendidos à parte, também ganham modelos novos, e quem comprou recebe sem pagar de novo.'],
+    ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
+    ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
+    ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p><ul>' +
+    // '<li><b>30/11/2026:</b> <b>Árvores do Mundo</b> no Kit Espaço e Ciência. Todos os baralhos ganharam uma carta de apresentação e uma carta que explica como comparar os números.</li>' +
+    // '<li><b>29/11/2026:</b> <b>Raças de Gatos</b> no Kit Bichos do Mundo. E o novo <b>Kit Corpo Humano</b>: Trunfo Corpo Humano e Atlas do Corpo Humano, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês comparando o bebê com frutas.</li>' +
+    // '<li><b>28/11/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b> e <b>Fenômenos da Natureza</b> (Kit Espaço e Ciência).</li>' +
+    '<li><b>27/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li></ul>' +
+    '<p>Cada baralho novo vem com todas as atividades do tema.</p>'],
 ]
 
 // saida/pdf/checklists/<area>: cada checklist em versao menino e menina
 export const CHECKLISTS = {
-  pacotes: [
-    { id: 'rotina', link: LINK_CHK_ROTINA, titulo: 'Rotina e Organização', cor: '#1971c2',
-      itens: ['Rotina da manhã', 'Rotina da noite', 'Mochila', 'Estojo', 'Lição de casa', 'Quarto arrumado', 'Tarefas da semana', 'Agenda da semana', 'Cartões de rotina'] },
-    { id: 'passeios', link: LINK_CHK_PASSEIOS, titulo: 'Passeios e Ocasiões', cor: '#d9480f',
-      itens: ['Mala da praia', 'Mala do campo', 'Mala do frio', 'Festa do pijama', 'Piscina e clube', 'Lancheira da semana'] },
-    { id: 'habitos', link: LINK_CHK_HABITOS, titulo: 'Hábitos e Emoções', cor: '#2b8a3e',
-      itens: ['Lavar as mãos', 'Escovar os dentes', 'Hora do banho', 'Termômetro das emoções', 'Antes do tablet', 'Registro de leitura', 'Segurança', 'Banheiro público'] },
-    { id: 'esportes', link: LINK_CHK_ESPORTES, titulo: 'Esportes', cor: '#c2255c',
-      itens: ['Futebol', 'Natação', 'Judô', 'Jiu-jítsu', 'Caratê', 'Balé', 'Vôlei', 'Basquete', 'Patinação'] },
-  ],
-  fotos: [
-    ['rotina-manha-menina', 'Checklist da rotina da manhã com desenhos de cada passo'],
-    ['tarefas-semana-menino', 'Quadro de tarefas da semana com bolinhas para pintar'],
-    ['mochila-menina', 'Checklist da mochila com roupas e material da escola'],
-    ['jiujitsu-menino', 'Checklist da bolsa de jiu-jítsu com kimono, faixa e garrafinha'],
-  ],
+    pacotes: [
+        {
+            id: 'rotina', link: LINK_CHK_ROTINA, titulo: 'Rotina e Organização', cor: '#1971c2',
+            itens: ['Rotina da manhã', 'Rotina da noite', 'Mochila', 'Estojo', 'Lição de casa', 'Quarto arrumado', 'Tarefas da semana', 'Agenda da semana', 'Cartões de rotina']
+        },
+        {
+            id: 'passeios', link: LINK_CHK_PASSEIOS, titulo: 'Passeios e Ocasiões', cor: '#d9480f',
+            itens: ['Mala da praia', 'Mala do campo', 'Mala do frio', 'Festa do pijama', 'Piscina e clube', 'Lancheira da semana']
+        },
+        {
+            id: 'habitos', link: LINK_CHK_HABITOS, titulo: 'Hábitos e Emoções', cor: '#2b8a3e',
+            itens: ['Lavar as mãos', 'Escovar os dentes', 'Hora do banho', 'Termômetro das emoções', 'Antes do tablet', 'Registro de leitura', 'Segurança', 'Banheiro público']
+        },
+        {
+            id: 'esportes', link: LINK_CHK_ESPORTES, titulo: 'Esportes', cor: '#c2255c',
+            itens: ['Futebol', 'Natação', 'Judô', 'Jiu-jítsu', 'Caratê', 'Balé', 'Vôlei', 'Basquete', 'Patinação']
+        },
+    ],
+    fotos: [
+        ['rotina-manha-menina', 'Checklist da rotina da manhã com desenhos de cada passo'],
+        ['tarefas-semana-menino', 'Quadro de tarefas da semana com bolinhas para pintar'],
+        ['mochila-menina', 'Checklist da mochila com roupas e material da escola'],
+        ['jiujitsu-menino', 'Checklist da bolsa de jiu-jítsu com kimono, faixa e garrafinha'],
+    ],
 }
