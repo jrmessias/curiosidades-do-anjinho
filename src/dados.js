@@ -2,6 +2,7 @@
 export const PRECO_KIT = 9.90         // preco de cada kit tematico, em reais
 export const PRECO_COMPLETA = 60      // preco da Colecao Completa, em reais
 export const PRECO_DESAFIO = 19.90    // preco do Desafio de Ferias avulso (bonus gratis na Colecao Completa)
+export const PRECO_TRUNFO = 19.90     // preco da Colecao Trunfo (so os jogos de Trunfo, sem as atividades)
 
 // links de checkout da Cakto (https://...). Vazio = botao "Em breve" no lugar do botao de compra
 export const LINK_DINOSSAUROS = 'https://pay.cakto.com.br/36emq5u_1380389'
@@ -12,9 +13,10 @@ export const LINK_CIENCIA = 'https://pay.cakto.com.br/34snswt_1380420'
 export const LINK_MUNDO = 'https://pay.cakto.com.br/36sehhw_1380423'
 export const LINK_BRASIL = 'https://pay.cakto.com.br/36fipda_1380426'
 export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
-export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'  // produto criado INATIVO em 29/11; ativar na Cakto antes de publicar
+export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'
 export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
-export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'  // produto INATIVO na Cakto (link do Drive ja configurado em 02/12); ativar na Cakto antes de publicar
+export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'
+export const LINK_TRUNFO = 'https://pay.cakto.com.br/ks4mib9_1403753'  // Colecao Trunfo
 
 // checklists: 4 pacotes (PRECO_PACOTE_CHK cada) ou o Checklists Completo
 export const PRECO_PACOTE_CHK = 9.90   // preco de cada pacote de checklists, em reais
@@ -135,6 +137,9 @@ export const KITS = [
 ]
 
 export const COMPLETA = {baralhos: 75, atividades: 2063}
+
+// Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
+export const TRUNFO = {baralhos: 84, cartas: 84 * 32}
 
 // Desafio de Ferias: saida/pdf/desafio-ferias/desafio-ferias-30-dias.pdf (gerador desafio-ferias/montar.py)
 export const DESAFIO = [
