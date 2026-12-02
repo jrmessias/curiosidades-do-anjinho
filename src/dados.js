@@ -14,7 +14,7 @@ export const LINK_BRASIL = 'https://pay.cakto.com.br/36fipda_1380426'
 export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
 export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'  // produto criado INATIVO em 29/11; ativar na Cakto antes de publicar
 export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
-export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'  // produto criado INATIVO em 02/12 (link de acesso do e-mail provisorio); trocar o link do Drive e ativar na Cakto antes de publicar
+export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'  // produto INATIVO na Cakto (link do Drive ja configurado em 02/12); ativar na Cakto antes de publicar
 
 // checklists: 4 pacotes (PRECO_PACOTE_CHK cada) ou o Checklists Completo
 export const PRECO_PACOTE_CHK = 9.90   // preco de cada pacote de checklists, em reais
