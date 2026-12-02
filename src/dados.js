@@ -1,6 +1,7 @@
 // ===== Ajuste aqui: precos e links de compra =====
 export const PRECO_KIT = 9.90         // preco de cada kit tematico, em reais
 export const PRECO_COMPLETA = 60      // preco da Colecao Completa, em reais
+export const PRECO_DESAFIO = 19.90    // preco do Desafio de Ferias avulso (bonus gratis na Colecao Completa)
 
 // links de checkout da Cakto (https://...). Vazio = botao "Em breve" no lugar do botao de compra
 export const LINK_DINOSSAUROS = 'https://pay.cakto.com.br/36emq5u_1380389'
@@ -13,6 +14,7 @@ export const LINK_BRASIL = 'https://pay.cakto.com.br/36fipda_1380426'
 export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
 export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'  // produto criado INATIVO em 29/11; ativar na Cakto antes de publicar
 export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
+export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'  // produto INATIVO na Cakto (link do Drive ja configurado em 02/12); ativar na Cakto antes de publicar
 
 // checklists: 4 pacotes (PRECO_PACOTE_CHK cada) ou o Checklists Completo
 export const PRECO_PACOTE_CHK = 9.90   // preco de cada pacote de checklists, em reais
@@ -134,6 +136,15 @@ export const KITS = [
 
 export const COMPLETA = {baralhos: 75, atividades: 2063}
 
+// Desafio de Ferias: saida/pdf/desafio-ferias/desafio-ferias-30-dias.pdf (gerador desafio-ferias/montar.py)
+export const DESAFIO = [
+    '30 temas, de dinossauros a foguetes',
+    'Desafio em família com coisas de casa, todo dia',
+    'Fichas, caça-palavras e labirintos com fotos reais',
+    'Calendário, medalhas e diploma de Campeão das Férias',
+    '100 páginas em PDF, com respostas',
+]
+
 export const MATERIAIS = [
     ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
     ['trilha', 'Trilha', 'Tabuleiro com desafios e cartas.', 'Tabuleiro de trilha com dinossauros'],
@@ -159,11 +170,14 @@ export const FAQ = [
     ['Por quanto tempo tenho acesso?', 'O acesso vale por 1 ano a partir da compra, ou até o material deixar de ser oferecido, o que acontecer primeiro. Os arquivos que você baixar continuam seus para imprimir quando quiser.'],
     ['Achei um dado errado ou um problema no arquivo. O que faço?', 'Fale com a gente pelo botão do WhatsApp no canto da tela ou pelo link Fale com a gente, no rodapé. Vale para dado errado em alguma carta, problema para baixar ou arquivo que não abre ou não imprime direito. Corrigimos o arquivo.'],
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
-    ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p><ul>' +
-    // '<li><b>30/11/2026:</b> <b>Árvores do Mundo</b> no Kit Espaço e Ciência. Todos os baralhos ganharam uma carta de apresentação e uma carta que explica como comparar os números.</li>' +
+    ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
+    '<ul>' +
+    // '<li><b>30/11/2026:</b> <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3</b> e <b>Cães 2</b> no Kit Bichos do Mundo. E o novo <b>Desafio de Férias: 30 dias longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. Grátis para quem tem a Coleção Completa.</li>' +
+    // '<li><b>30/11/2026:</b> <b>Árvores do Mundo</b> no Kit Espaço e Ciência.</li>' +
     // '<li><b>29/11/2026:</b> <b>Raças de Gatos</b> no Kit Bichos do Mundo. E o novo <b>Kit Corpo Humano</b>: Trunfo Corpo Humano e Atlas do Corpo Humano, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês comparando o bebê com frutas.</li>' +
-    // '<li><b>28/11/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b> e <b>Fenômenos da Natureza</b> (Kit Espaço e Ciência).</li>' +
-    '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> e <b>Árvores do Mundo</b> (Kit Espaço e Ciência), <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3</b> e <b>Cães 2</b> (Kit Bichos do Mundo) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li></ul>' +
+    '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b> e <b>Fenômenos da Natureza</b> (Kit Espaço e Ciência).</li>' +
+    '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
+    '</ul>' +
     '<p><b>Cada baralho novo vem com todas as atividades do tema.</b></p>'],
 ]
 
