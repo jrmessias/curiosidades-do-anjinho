@@ -249,31 +249,6 @@ export default function App() {
         </div>
       </section>
 
-      <section className="bloco" id="trunfo" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <motion.div className="oferta" initial={{ opacity: 0, scale: 0.96, y: 30 }} whileInView={{ opacity: 1, scale: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
-            <motion.div variants={grupo} {...naTela}>
-              <motion.div className="rotulo" variants={item}>Só os jogos</motion.div>
-              <motion.h2 variants={item}>Coleção Trunfo</motion.h2>
-              <motion.p variants={item}>Para quem quer só jogar: todos os baralhos de Trunfo da coleção, sem as atividades. Cada jogo tem 32 cartas com números reais e uma curiosidade, as regras e a caixa para montar.</motion.p>
-              <ul>
-                <motion.li variants={item}><Contador ate={TRUNFO.baralhos} /> jogos de Trunfo</motion.li>
-                <motion.li variants={item}>Mais de <b>{TRUNFO.cartas.toLocaleString('pt-BR')}</b> cartas para imprimir</motion.li>
-                <motion.li variants={item}>Dinossauros, bichos, veículos, espaço, países, Brasil e mais</motion.li>
-              </ul>
-              <motion.div className="valor" variants={item}>
-                <span className="por">{brl(PRECO_TRUNFO)}</span>
-              </motion.div>
-              {temLink(LINK_TRUNFO) ? <motion.a className="btn btn-ouro" href={LINK_TRUNFO} whileTap={{ scale: 0.96 }}>Quero a Coleção Trunfo</motion.a> : <EmBreve />}
-            </motion.div>
-            <motion.img src={img('colecao-trunfo.png')} alt="Arte da Coleção Trunfo com cartas de Trunfo" loading="lazy"
-              initial={{ rotate: 8, x: 40, opacity: 0 }} whileInView={{ rotate: 2, x: 0, opacity: 1 }}
-              viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
-          </motion.div>
-        </div>
-      </section>
-
       <section className="bloco" id="desafio" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <motion.div className="oferta" initial={{ opacity: 0, scale: 0.96, y: 30 }} whileInView={{ opacity: 1, scale: 1, y: 0 }}
@@ -296,6 +271,31 @@ export default function App() {
               autoPlay muted loop playsInline controls preload="metadata" aria-label="Vídeo do Desafio de Férias"
               style={{ borderRadius: 18, maxHeight: 560, width: 'auto', maxWidth: '100%', justifySelf: 'center' }}
               initial={{ x: 40, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}
+              viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="bloco" id="trunfo" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <motion.div className="oferta" initial={{ opacity: 0, scale: 0.96, y: 30 }} whileInView={{ opacity: 1, scale: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Só os jogos</motion.div>
+              <motion.h2 variants={item}>Coleção Trunfo</motion.h2>
+              <motion.p variants={item}>Para quem quer só jogar: todos os baralhos de Trunfo da coleção, sem as atividades. Cada jogo tem 32 cartas com números reais e uma curiosidade, as regras e a caixa para montar.</motion.p>
+              <ul>
+                <motion.li variants={item}><Contador ate={TRUNFO.baralhos} /> jogos de Trunfo</motion.li>
+                <motion.li variants={item}>Mais de <b>{TRUNFO.cartas.toLocaleString('pt-BR')}</b> cartas para imprimir</motion.li>
+                <motion.li variants={item}>Dinossauros, bichos, veículos, espaço, países, Brasil e mais</motion.li>
+              </ul>
+              <motion.div className="valor" variants={item}>
+                <span className="por">{brl(PRECO_TRUNFO)}</span>
+              </motion.div>
+              {temLink(LINK_TRUNFO) ? <motion.a className="btn btn-ouro" href={LINK_TRUNFO} whileTap={{ scale: 0.96 }}>Quero a Coleção Trunfo</motion.a> : <EmBreve />}
+            </motion.div>
+            <motion.img src={img('colecao-trunfo.png')} alt="Arte da Coleção Trunfo com cartas de Trunfo" loading="lazy"
+              initial={{ rotate: 8, x: 40, opacity: 0 }} whileInView={{ rotate: 2, x: 0, opacity: 1 }}
               viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
           </motion.div>
         </div>
