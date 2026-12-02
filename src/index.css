@@ -55,7 +55,7 @@ section[id]{scroll-margin-top:72px}
 
 section.bloco{padding:84px 0}
 #como{background:radial-gradient(ellipse 60% 50% at 10% 0%,rgba(95,61,196,.10),transparent 70%),radial-gradient(ellipse 50% 60% at 95% 100%,rgba(255,212,59,.22),transparent 70%),var(--creme)}
-#kits{background:radial-gradient(ellipse 70% 40% at 50% 0%,rgba(255,212,59,.25),transparent 70%),radial-gradient(ellipse 50% 50% at 0% 70%,rgba(25,113,194,.10),transparent 70%),radial-gradient(ellipse 50% 50% at 100% 90%,rgba(43,138,62,.10),transparent 70%),var(--creme)}
+#kits{background:radial-gradient(ellipse 70% 40% at 50% 0%,rgba(255,212,59,.25),transparent 70%),radial-gradient(ellipse 50% 50% at 0% 55%,rgba(25,113,194,.10),transparent 70%),radial-gradient(ellipse 50% 50% at 100% 50%,rgba(43,138,62,.10),transparent 70%),var(--creme)}
 .cab{text-align:center;max-width:720px;margin:0 auto 46px}
 .cab .rotulo{color:var(--roxo)}
 .cab h2{margin:10px 0 14px}
