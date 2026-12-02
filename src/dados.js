@@ -42,7 +42,7 @@ export const brl = (v) => v.toLocaleString('pt-BR', {
     minimumFractionDigits: Number.isInteger(v) ? 0 : 2
 })
 
-// Numeros de contar() em marketing/gerar.py (26/11/2026). Atualize aqui quando entrar baralho ou material novo.
+// Numeros de contar() em marketing/gerar.py (02/12/2026). Atualize aqui quando entrar baralho ou material novo.
 export const KITS = [
     {
         id: 'dinossauros',
@@ -70,9 +70,9 @@ export const KITS = [
         titulo: 'Bichos do Mundo',
         cor: '#2b8a3e',
         capa: 'felinos',
-        baralhos: 17,
-        atividades: 479,
-        temas: 'Felinos, Safári, Cães, Cobras, Aves, Pássaros, Répteis, Anfíbios, Aranhas, Insetos (2), Venenosos, Fazenda, Madagascar, Ártico, Antártida e Raças de Gatos.'
+        baralhos: 22,
+        atividades: 620,
+        temas: 'Felinos, Safári, Cães (2), Cobras, Aves (2), Pássaros (2), Répteis, Anfíbios, Aranhas, Insetos (3), Venenosos, Fazenda, Madagascar, Ártico, Antártida, Raças de Gatos e Raças de Cavalos.'
     },
     {
         id: 'veiculos',
@@ -90,9 +90,9 @@ export const KITS = [
         titulo: 'Espaço e Ciência',
         cor: '#364fc7',
         capa: 'espaco',
-        baralhos: 13,
-        atividades: 365,
-        temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza e Árvores do Mundo.'
+        baralhos: 14,
+        atividades: 392,
+        temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza, Árvores do Mundo e Sondas e Satélites.'
     },
     {
         id: 'mundo',
@@ -100,9 +100,9 @@ export const KITS = [
         titulo: 'Volta ao Mundo',
         cor: '#0c8599',
         capa: 'paises',
-        baralhos: 13,
-        atividades: 293,
-        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos e Estádios do Mundo.'
+        baralhos: 16,
+        atividades: 379,
+        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos, Estádios, Castelos, Capitais e Faróis do Mundo.'
     },
     {
         id: 'brasil',
@@ -131,15 +131,15 @@ export const KITS = [
         cor: '#c62828',
         capa: 'corpo-humano',
         baralhos: 1,
-        atividades: 33,
+        atividades: 34,
         temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe e gestação mês a mês.'
     },
 ]
 
-export const COMPLETA = {baralhos: 75, atividades: 2063}
+export const COMPLETA = {baralhos: 84, atividades: 2318}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
-export const TRUNFO = {baralhos: 84, cartas: 84 * 32}
+export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
 
 // Desafio de Ferias: saida/pdf/desafio-ferias/desafio-ferias-30-dias.pdf (gerador desafio-ferias/montar.py)
 export const DESAFIO = [

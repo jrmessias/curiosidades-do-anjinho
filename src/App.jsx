@@ -206,7 +206,7 @@ export default function App() {
                   whileHover={{ scale: 1.06 }} transition={{ duration: 0.4 }} /></div>
                 <div className="corpo">
                   <h3>{k.titulo}</h3>
-                  <div className="nums"><b>{k.baralhos}</b> baralhos · <b>{k.atividades}</b> atividades</div>
+                  <div className="nums"><b>{k.baralhos}</b> baralho{k.baralhos > 1 ? 's' : ''} · <b>{k.atividades}</b> atividades</div>
                   <div className="temas">{k.temas}</div>
                   <div className="rodape">
                     <div className="preco">{brl(PRECO_KIT)}</div>
