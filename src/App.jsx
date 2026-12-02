@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl,
+import { KITS, COMPLETA, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -231,6 +231,7 @@ export default function App() {
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
+                <motion.li variants={item}><b>Bônus:</b> Desafio de Férias</motion.li>
               </ul>
               <motion.div className="valor" variants={item}>
                 <span className="de">{brl(KITS.length * PRECO_KIT)} nos kits separados</span>
@@ -243,6 +244,33 @@ export default function App() {
             </motion.div>
             <motion.img src={img('kit-completo.png')} alt="Arte da Coleção Completa com cartas de Trunfo" loading="lazy"
               initial={{ rotate: 8, x: 40, opacity: 0 }} whileInView={{ rotate: 2, x: 0, opacity: 1 }}
+              viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="bloco" id="desafio" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <motion.div className="oferta" initial={{ opacity: 0, scale: 0.96, y: 30 }} whileInView={{ opacity: 1, scale: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Novo · Férias</motion.div>
+              <motion.h2 variants={item}>Desafio de Férias: 30 dias longe das telas</motion.h2>
+              <motion.p variants={item}>Um plano pronto para as férias: um tema por dia e 3 atividades em cada um. Você não precisa planejar nada. É só imprimir e brincar, de 20 a 30 minutos por dia.</motion.p>
+              <ul>
+                {DESAFIO.map((t) => <motion.li key={t} variants={item}>{t}</motion.li>)}
+              </ul>
+              <motion.p variants={item}><b>Grátis para quem leva a Coleção Completa.</b></motion.p>
+              <motion.div className="valor" variants={item}>
+                <span className="por">{brl(PRECO_DESAFIO)}</span>
+              </motion.div>
+              {temLink(LINK_DESAFIO) ? <motion.a className="btn btn-ouro" href={LINK_DESAFIO} whileTap={{ scale: 0.96 }}>Quero o Desafio</motion.a> : <EmBreve />}
+            </motion.div>
+            {/* video do Reels (marketing/instagram/videos): comeca sem som; os controles ligam o audio */}
+            <motion.video src={`${import.meta.env.BASE_URL}video/desafio-ferias.mp4`} poster={img('desafio-ferias.png')}
+              autoPlay muted loop playsInline controls preload="metadata" aria-label="Vídeo do Desafio de Férias"
+              style={{ borderRadius: 18, maxHeight: 560, width: 'auto', maxWidth: '100%', justifySelf: 'center' }}
+              initial={{ x: 40, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}
               viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
           </motion.div>
         </div>
