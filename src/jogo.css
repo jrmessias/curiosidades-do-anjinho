@@ -1,0 +1,100 @@
+/* jogo demonstração (jogar.html) */
+.j-topo-site{position:sticky}
+.j-ver{min-height:40px;padding:0 18px;font-size:15px}
+.j-mesa{min-height:calc(100vh - 72px);background:radial-gradient(1200px 600px at 50% -10%,#6b4bd6 0%,var(--roxo-esc) 55%,#22164d 100%);color:var(--creme);padding:28px 0 60px;overflow-x:hidden}
+.j-cab{text-align:center;margin-bottom:18px}
+.j-cab h1{font-size:clamp(34px,6vw,56px);margin-top:6px;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+
+/* início */
+.j-intro{max-width:620px;margin:0 auto;text-align:center}
+.j-leque{position:relative;height:170px;margin:10px auto 20px;width:100%;max-width:420px}
+.j-leque img{position:absolute;left:50%;top:10px;width:150px;margin-left:-75px;aspect-ratio:3/2;object-fit:cover;border-radius:12px;background:#fff;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.35);transform-origin:50% 140%}
+.j-intro h2{font-size:30px}
+.j-intro ol{text-align:left;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:18px 22px 18px 42px;margin:16px 0 22px}
+.j-intro li{margin:6px 0}
+.j-comecar{font-size:20px;min-height:58px;padding:0 40px}
+
+/* placar */
+.j-placar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;max-width:760px;margin:0 auto 18px}
+.j-pilha{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:2px solid transparent;transition:border-color .3s,background .3s}
+.j-pilha:last-child{flex-direction:row-reverse;text-align:right}
+.j-pilha.ativo{border-color:var(--ouro);background:rgba(255,212,59,.12)}
+.j-pilha span{display:block;font-size:13px;font-weight:700;opacity:.8}
+.j-pilha b{display:inline-block;font-family:"Parque",sans-serif;font-size:30px;line-height:1}
+.j-cartinhas{position:relative;flex:none;width:34px;height:46px;margin-right:16px}
+.j-pilha:last-child .j-cartinhas{margin:0 0 0 16px}
+.j-cartinhas i{position:absolute;inset:0;border-radius:6px;background:var(--roxo);border:2px solid var(--creme)}
+.j-centro{display:flex;flex-direction:column;align-items:center;gap:6px;font-family:"Mono",monospace;font-size:13px;letter-spacing:.08em}
+.j-monte{background:var(--ouro);color:var(--tinta);border-radius:999px;padding:2px 10px;font-weight:700}
+
+/* duelo */
+.j-duelo{display:grid;grid-template-columns:1fr 200px 1fr;align-items:center;gap:16px;max-width:1000px;margin:0 auto}
+.j-lado{display:flex;justify-content:center}
+.j-meio{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:180px;text-align:center}
+.j-vs{font-family:"Parque",sans-serif;font-size:44px;color:var(--ouro);opacity:.35;position:absolute;z-index:0}
+.j-aviso{position:relative;z-index:1;font-weight:900;font-size:18px;margin:0}
+.j-pontos i{display:inline-block;animation:j-pula 1s infinite;font-style:normal}
+.j-pontos i:nth-child(2){animation-delay:.15s}.j-pontos i:nth-child(3){animation-delay:.3s}
+@keyframes j-pula{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.j-res{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:18px;background:var(--creme-2);color:var(--tinta);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.j-res b{font-family:"Parque",sans-serif;font-size:24px}
+.j-res.eu b{color:#2b8a3e}.j-res.pc b{color:#c92a2a}.j-res.empate b{color:#e67700}
+.j-res span{font-weight:700;font-size:15px}
+.j-res small{font-size:14px;font-weight:700;color:var(--suave)}
+
+/* carta */
+.j-carta-cena{perspective:1200px;width:min(300px,100%)}
+.j-carta{position:relative;transform-style:preserve-3d;aspect-ratio:63/88}
+.j-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;overflow:hidden;box-shadow:0 16px 34px rgba(0,0,0,.4)}
+.j-frente{background:#fff;color:var(--tinta);border:5px solid var(--g);display:flex;flex-direction:column}
+.j-verso{transform:rotateY(180deg);background:repeating-linear-gradient(45deg,var(--roxo) 0 14px,#4d31b0 14px 28px);border:6px solid var(--creme);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.j-verso img{width:42%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.j-verso span{font-family:"Parque",sans-serif;font-size:30px;color:var(--ouro)}
+.j-verso small{font-family:"Mono",monospace;letter-spacing:.2em;color:var(--creme)}
+.j-topo{display:flex;align-items:center;gap:8px;padding:8px 10px 6px}
+.j-cod{flex:none;width:38px;height:38px;border-radius:50%;background:var(--g);color:#fff;font-family:"Parque",sans-serif;font-size:17px;display:grid;place-items:center}
+.j-topo b{display:block;font-family:"Parque",sans-serif;font-size:19px;line-height:1.05}
+.j-topo small{display:block;font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.j-selo{margin-left:auto;background:var(--ouro);color:var(--tinta);font-weight:900;font-size:10px;padding:3px 7px;border-radius:6px;transform:rotate(6deg)}
+.j-foto{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 8px}
+.j-foto img{max-height:100%;object-fit:contain}
+.j-regra{margin:0 10px 4px;text-align:center;font-size:11px;font-weight:900;color:#c92a2a;border:2px solid #ffc9c9;border-radius:8px;background:#fff5f5}
+.j-attrs{list-style:none;margin:0;padding:0 8px;display:flex;flex-direction:column;gap:2px}
+.j-attrs li{display:flex;justify-content:space-between;align-items:baseline;padding:3px 8px;border-radius:7px;font-size:13px;background:color-mix(in srgb,var(--g) 9%,#fff);transition:background .3s,transform .3s}
+.j-attrs li b{font-size:15px}
+.j-attrs li small{font-size:10px;color:var(--suave)}
+.j-attrs li.sel{transform:scale(1.05);background:var(--ouro)}
+.j-attrs li.ganhou{background:#b2f2bb;box-shadow:0 0 0 2px #2b8a3e}
+.j-attrs li.perdeu{background:#ffc9c9;box-shadow:0 0 0 2px #c92a2a}
+.j-attrs li.empatou{background:#ffe8cc;box-shadow:0 0 0 2px #e67700}
+.j-curio{margin:4px 0 0;padding:6px 10px 9px;font-size:10.5px;line-height:1.3;font-style:italic;color:var(--suave)}
+.j-curio b{color:var(--g);font-style:normal}
+
+/* botões de atributo */
+.j-botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px;margin:22px auto 0}
+.j-botoes button{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:150px;padding:10px 16px;border-radius:16px;border:none;cursor:pointer;background:var(--ouro);color:var(--tinta);font:700 14px "Lato",sans-serif;box-shadow:0 5px 0 #c9a10a}
+.j-botoes button b{font-family:"Parque",sans-serif;font-size:20px}
+.j-botoes button:disabled{cursor:default;opacity:.35;box-shadow:none}
+.j-botoes button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* fim */
+.j-final{position:relative;max-width:620px;margin:20px auto 0;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px 22px;overflow:hidden}
+.j-final h2{font-size:clamp(32px,6vw,48px);color:var(--ouro)}
+.j-final .acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:18px 0 10px}
+.j-final button{border:none;cursor:pointer;font-size:16px}
+.j-convite{opacity:.85;font-size:15px}
+.j-confete{position:absolute;inset:0;pointer-events:none}
+.j-confete i{position:absolute;top:0;width:9px;height:14px;border-radius:2px}
+
+@media (max-width:760px){
+  .j-duelo{grid-template-columns:1fr 1fr;gap:10px}
+  .j-meio{grid-column:1/-1;grid-row:2;min-height:110px}
+  .j-carta-cena{width:100%}
+  .j-topo b{font-size:14px}.j-topo small{display:none}.j-cod{width:28px;height:28px;font-size:13px}
+  .j-centro{font-size:11px;white-space:nowrap}.j-pilha span{font-size:11px}
+  .j-attrs li{font-size:10px;padding:2px 5px}.j-attrs li b{font-size:11px}
+  .j-curio{display:none}
+  .j-botoes button{min-width:46%;padding:8px}
+  .j-pilha{padding:8px}.j-pilha b{font-size:24px}
+  .j-ver{display:none}
+}
