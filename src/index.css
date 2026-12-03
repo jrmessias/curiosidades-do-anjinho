@@ -230,3 +230,10 @@ footer{background:#1a1230;color:rgba(244,234,213,.85);text-align:center;font-siz
 }
 @media (max-width:760px){.pacotes .kit{flex-direction:column;border-left:0;border-top:6px solid var(--c)}.pacotes .kit .capa{width:auto}.pacotes .kit .temas{display:block}.pacotes .kit .rodape{flex-direction:row;align-items:center}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.topo{transition:none}.aurora i,.oferta,.oferta .btn-ouro:after,.brilho,.zap:before,.contato[open]{animation:none}}
+
+/* convite para o jogo demonstração */
+.experimente{background:linear-gradient(120deg,var(--roxo-esc),var(--roxo));color:var(--creme);padding:44px 0}
+.experimente .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.experimente h2{font-size:clamp(26px,4vw,38px);margin:8px 0}
+.experimente p{margin:0;opacity:.9;max-width:560px}
+.experimente .btn{font-size:19px;min-height:56px;padding:0 36px}
