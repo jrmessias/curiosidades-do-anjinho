@@ -180,6 +180,17 @@ export default function App() {
         </div>
       </section>
 
+      <section className="experimente">
+        <motion.div className="wrap" variants={grupo} {...naTela}>
+          <motion.div variants={item}>
+            <span className="rotulo">Experimente agora</span>
+            <h2>Jogue uma partida de Trunfo Dinossauros</h2>
+            <p>Uma demonstração com 16 cartas, contra o computador. Escolha o número mais forte e ganhe as cartas!</p>
+          </motion.div>
+          <motion.a className="btn btn-ouro" href="jogar.html" variants={item} whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>Jogar agora</motion.a>
+        </motion.div>
+      </section>
+
       <section className="bloco materiais">
         <div className="wrap">
           <Cab rotulo="O que vem nos kits" titulo="Muito mais que cartas" texto="Cada tema vem com o jogo de Trunfo e dezenas de atividades. Veja alguns exemplos do Kit Dinossauros." />
