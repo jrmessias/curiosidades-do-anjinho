@@ -60,9 +60,9 @@ export const KITS = [
         titulo: 'Fundo do Mar',
         cor: '#1971c2',
         capa: 'tubaroes',
-        baralhos: 5,
-        atividades: 146,
-        temas: 'Tubarões, Vida Marinha, Peixes, Mamíferos Marinhos, Crustáceos e Moluscos.'
+        baralhos: 6,
+        atividades: 175,
+        temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos.'
     },
     {
         id: 'bichos',
@@ -100,9 +100,9 @@ export const KITS = [
         titulo: 'Volta ao Mundo',
         cor: '#0c8599',
         capa: 'paises',
-        baralhos: 17,
-        atividades: 417,
-        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos, Estádios, Castelos, Capitais, Faróis do Mundo e Instrumentos Musicais.'
+        baralhos: 18,
+        atividades: 444,
+        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos, Estádios, Castelos, Capitais, Faróis do Mundo, Instrumentos Musicais e Artes e Pintores.'
     },
     {
         id: 'brasil',
@@ -136,7 +136,7 @@ export const KITS = [
     },
 ]
 
-export const COMPLETA = {baralhos: 87, atividades: 2493}
+export const COMPLETA = {baralhos: 89, atividades: 2549}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -181,7 +181,7 @@ export const FAQ = [
     // '<li><b>30/11/2026:</b> <b>Árvores do Mundo</b> no Kit Espaço e Ciência.</li>' +
     // '<li><b>29/11/2026:</b> <b>Raças de Gatos</b> no Kit Bichos do Mundo. E o novo <b>Kit Corpo Humano</b>: Trunfo Corpo Humano e Atlas do Corpo Humano, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês comparando o bebê com frutas.</li>' +
     // Novidades de 04/12: descomentar no dia 04/12/2026 (pedido do usuario: site so vai ao ar em 04/12)
-    // '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), com Carcarodontossauro, Carnotauro, Dreadnoughtus, Deinoqueiro e 4 dinossauros brasileiros. <b>Insetos 4</b> (Kit Bichos do Mundo), com o serra-pau, a mariposa-cometa, o louva-a-deus-diabo-de-flor e a formiga-armadilha, que fecha a mandíbula a 230 km/h. <b>Instrumentos Musicais</b> (Kit Volta ao Mundo), do violino ao órgão de tubos, com berimbau, pandeiro e cuíca. E as novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Estão nos kits Bichos do Mundo (16 bichos), Dinossauros (8), Fundo do Mar (8), Mitologia (6 criaturas) e Brasil (6 personagens do folclore). E o Kit Corpo Humano ganhou 4 atividades do Atlas: desenhos para colorir, ligue o nome à parte do corpo, quiz com 36 cartas e quebra-cabeça, e 3 máscaras: caveira, músculos do rosto e cérebro. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos: dois tabuleiros, cartas secretas e perguntas de sim ou não para descobrir a carta do outro.</li>' +
+    // '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), com Carcarodontossauro, Carnotauro, Dreadnoughtus, Deinoqueiro e 4 dinossauros brasileiros. <b>Insetos 4</b> (Kit Bichos do Mundo), com o serra-pau, a mariposa-cometa, o louva-a-deus-diabo-de-flor e a formiga-armadilha, que fecha a mandíbula a 230 km/h. <b>Instrumentos Musicais</b> (Kit Volta ao Mundo), do violino ao órgão de tubos, com berimbau, pandeiro e cuíca. <b>Artes e Pintores</b> (Kit Volta ao Mundo), da Mona Lisa à Noite Estrelada, com 4 quadros brasileiros, como Independência ou Morte e Caipira Picando Fumo. <b>Peixes 2</b> (Kit Fundo do Mar), com o esturjão-beluga, o peixe-gota, o celacanto e 4 bagres-rafael, os peixes que "falam". E as novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Estão nos kits Bichos do Mundo (16 bichos), Dinossauros (8), Fundo do Mar (8), Mitologia (6 criaturas) e Brasil (6 personagens do folclore). E o Kit Corpo Humano ganhou 4 atividades do Atlas: desenhos para colorir, ligue o nome à parte do corpo, quiz com 36 cartas e quebra-cabeça, e 3 máscaras: caveira, músculos do rosto e cérebro. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos: dois tabuleiros, cartas secretas e perguntas de sim ou não para descobrir a carta do outro.</li>' +
     '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b>, <b>Fenômenos da Natureza</b> e <b>Sondas e Satélites</b> (Kit Espaço e Ciência), <b>Raças de Cavalos</b> (Kit Bichos do Mundo) e <b>Faróis do Mundo</b> (Kit Volta ao Mundo).</li>' +
     '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
     '</ul>' +
