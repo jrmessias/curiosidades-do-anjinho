@@ -49,7 +49,7 @@ export const brl = (v) => v.toLocaleString('pt-BR', {
     minimumFractionDigits: Number.isInteger(v) ? 0 : 2
 })
 
-// Numeros de contar() em marketing/gerar.py (06/12/2026). Atualize aqui quando entrar baralho ou material novo.
+// Numeros de contar() em marketing/gerar.py (07/12/2026). Atualize aqui quando entrar baralho ou material novo.
 export const KITS = [
     {
         id: 'dinossauros',
@@ -77,9 +77,9 @@ export const KITS = [
         titulo: 'Bichos Selvagens',
         cor: '#99582a',
         capa: 'felinos',
-        baralhos: 8,
-        atividades: 234,
-        temas: 'Felinos, Safári Africano, Madagascar, Primatas, Cobras, Répteis, Anfíbios e Animais Venenosos.'
+        baralhos: 9,
+        atividades: 263,
+        temas: 'Felinos, Safári Africano, Madagascar, Primatas, Animais da Amazônia, Cobras, Répteis, Anfíbios e Animais Venenosos.'
     },
     {
         id: 'aves',
@@ -87,9 +87,9 @@ export const KITS = [
         titulo: 'Aves',
         cor: '#0b7285',
         capa: 'aves',
-        baralhos: 4,
-        atividades: 118,
-        temas: 'Aves (2) e Pássaros (2).'
+        baralhos: 5,
+        atividades: 147,
+        temas: 'Aves (2), Pássaros (2) e Corujas e Aves de Rapina.'
     },
     {
         id: 'insetos',
@@ -213,7 +213,7 @@ export const KITS = [
     }
 ]
 
-export const COMPLETA = {baralhos: 97, atividades: 2780}
+export const COMPLETA = {baralhos: 99, atividades: 2838}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -254,7 +254,8 @@ export const FAQ = [
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
-    '<li><b>07/12/2026:</b> <b>Legumes</b> e <b>Verduras</b> (Kit Espaço e Ciência), <b>Ossos Humanos</b>, <b>Órgãos do Corpo</b> e <b>Músculos</b> (Kit Corpo Humano) e <b>Primatas</b> (Kit Bichos Selvagens). <b><i>Quem já comprou continua com tudo o que recebeu.</i></b></li>' +
+    '<li><b>07/12/2026:</b> Kits reorganizados por tema. Kits novos: <b>Kit Aves</b> (Aves, Pássaros e Corujas e Aves de Rapina), <b>Kit Insetos e Aranhas</b>, <b>Kit Pets e Fazenda</b> (Cães, Gatos, Cavalos e Fazenda), <b>Kit Forças Armadas</b> (Tanques, Caças, Navios e Helicópteros Militares), <b>Kit Espaço</b> (Planetas, Foguetes, Sondas e Satélites), <b>Kit Plantas e Alimentos</b> (Frutas, Árvores, Flores, Legumes e Verduras) e <b>Kit Construções e Cultura</b> (Construções, Castelos, Faróis, Moedas e Artes). '+
+    'Baralhos novos: Ossos, Órgãos e Músculos no <b>Kit Corpo Humano</b>; Primatas e Animais da Amazônia no <b>Kit Bichos Selvagens</b>. <i>Quem já comprou continua com tudo o que recebeu.</i></li>' +
     '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4 </b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado no Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: 30 dias longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
     '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b>, <b>Fenômenos da Natureza</b> e <b>Sondas e Satélites</b> (Kit Espaço e Ciência), <b>Raças de Cavalos</b> (Kit Bichos do Mundo) e <b>Faróis do Mundo</b> (Kit Volta ao Mundo).</li>' +
     '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
