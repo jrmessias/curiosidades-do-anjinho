@@ -1,16 +1,23 @@
 // ===== Ajuste aqui: precos e links de compra =====
-export const PRECO_KIT = 9.90         // preco de cada kit tematico, em reais
-export const PRECO_COMPLETA = 60      // preco da Colecao Completa, em reais
-export const PRECO_DESAFIO = 19.90    // preco do Desafio de Ferias avulso (bonus gratis na Colecao Completa)
-export const PRECO_TRUNFO = 19.90     // preco da Colecao Trunfo (so os jogos de Trunfo, sem as atividades)
+export const PRECO_KIT = 10.90        // preco de cada kit tematico, em reais
+export const PRECO_COMPLETA = 69.90     // preco da Colecao Completa, em reais
+export const PRECO_DESAFIO = 22.90    // preco do Desafio de Ferias avulso (bonus gratis na Colecao Completa)
+export const PRECO_TRUNFO = 22.90     // preco da Colecao Trunfo (so os jogos de Trunfo, sem as atividades)
 
 // links de checkout da Cakto (https://...). Vazio = botao "Em breve" no lugar do botao de compra
 export const LINK_DINOSSAUROS = 'https://pay.cakto.com.br/36emq5u_1380389'
 export const LINK_FUNDO_DO_MAR = 'https://pay.cakto.com.br/cxw3a3n_1380401'
-export const LINK_BICHOS = 'https://pay.cakto.com.br/ysvaa64_1380408'
+export const LINK_SELVAGENS = 'https://pay.cakto.com.br/ysvaa64_1380408'  // produto antigo Bichos do Mundo, agora Bichos Selvagens
+export const LINK_AVES = ''
+export const LINK_INSETOS = ''
+export const LINK_PETS = ''
 export const LINK_VEICULOS = 'https://pay.cakto.com.br/t4eprix_1380412'
+export const LINK_FORCAS = ''
+export const LINK_ESPACO = ''
 export const LINK_CIENCIA = 'https://pay.cakto.com.br/34snswt_1380420'
-export const LINK_MUNDO = 'https://pay.cakto.com.br/36sehhw_1380423'
+export const LINK_PAISES = 'https://pay.cakto.com.br/36sehhw_1380423'  // produto antigo Volta ao Mundo
+export const LINK_PLANTAS = ''
+export const LINK_CULTURA = ''
 export const LINK_BRASIL = 'https://pay.cakto.com.br/36fipda_1380426'
 export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
 export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'
@@ -42,7 +49,7 @@ export const brl = (v) => v.toLocaleString('pt-BR', {
     minimumFractionDigits: Number.isInteger(v) ? 0 : 2
 })
 
-// Numeros de contar() em marketing/gerar.py (03/12/2026). Atualize aqui quando entrar baralho ou material novo.
+// Numeros de contar() em marketing/gerar.py (06/12/2026). Atualize aqui quando entrar baralho ou material novo.
 export const KITS = [
     {
         id: 'dinossauros',
@@ -52,67 +59,137 @@ export const KITS = [
         capa: 'dinossauros',
         baralhos: 4,
         atividades: 121,
-        temas: 'Dinossauros, Dinossauros 2, Pré-Históricos e Animais Extintos.'
+        temas: 'Dinossauros (2), Pré-Históricos e Animais Extintos.'
     },
     {
         id: 'fundo-do-mar',
         link: LINK_FUNDO_DO_MAR,
-        titulo: 'Fundo do Mar',
+        titulo: 'Mar e Gelo',
         cor: '#1971c2',
         capa: 'tubaroes',
-        baralhos: 6,
-        atividades: 175,
-        temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos.'
+        baralhos: 8,
+        atividades: 233,
+        temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos, Animais do Ártico e Animais da Antártida.'
     },
     {
-        id: 'bichos',
-        link: LINK_BICHOS,
-        titulo: 'Bichos do Mundo',
-        cor: '#2b8a3e',
+        id: 'selvagens',
+        link: LINK_SELVAGENS,
+        titulo: 'Bichos Selvagens',
+        cor: '#99582a',
         capa: 'felinos',
-        baralhos: 23,
-        atividades: 672,
-        temas: 'Felinos, Safári, Cães (2), Cobras, Aves (2), Pássaros (2), Répteis, Anfíbios, Aranhas, Insetos (4), Venenosos, Fazenda, Madagascar, Ártico, Antártida, Raças de Gatos e Raças de Cavalos.'
+        baralhos: 8,
+        atividades: 234,
+        temas: 'Felinos, Safári Africano, Madagascar, Primatas, Cobras, Répteis, Anfíbios e Animais Venenosos.'
     },
     {
-        id: 'veiculos',
+        id: 'aves',
+        link: LINK_AVES,
+        titulo: 'Aves',
+        cor: '#0b7285',
+        capa: 'aves',
+        baralhos: 4,
+        atividades: 118,
+        temas: 'Aves (2) e Pássaros (2).'
+    },
+    {
+        id: 'insetos',
+        link: LINK_INSETOS,
+        titulo: 'Insetos e Aranhas',
+        cor: '#66a80f',
+        capa: 'insetos',
+        baralhos: 5,
+        atividades: 145,
+        temas: 'Insetos (4) e Aranhas.'
+    },
+    {
+        id: 'pets',
+        link: LINK_PETS,
+        titulo: 'Pets e Fazenda',
+        cor: '#e8590c',
+        capa: 'caes',
+        baralhos: 5,
+        atividades: 146,
+        temas: 'Cães (2), Raças de Gatos, Raças de Cavalos e Animais da Fazenda.'
+    },
+    {
+        id: 'transportes',
         link: LINK_VEICULOS,
-        titulo: 'Veículos e Máquinas',
+        titulo: 'Veículos',
         cor: '#c92a2a',
         capa: 'carros',
-        baralhos: 12,
-        atividades: 351,
-        temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Militares, Tanques, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.'
+        baralhos: 7,
+        atividades: 206,
+        temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros e Máquinas Gigantes.'
     },
     {
-        id: 'ciencia',
-        link: LINK_CIENCIA,
-        titulo: 'Espaço e Ciência',
+        id: 'forcas-armadas',
+        link: LINK_FORCAS,
+        titulo: 'Forças Armadas',
+        cor: '#4b5320',
+        capa: 'tanques',
+        baralhos: 5,
+        atividades: 145,
+        temas: 'Tanques, Máquinas Militares, Caças e Aviões Militares, Navios de Guerra e Helicópteros Militares.'
+    },
+    {
+        id: 'espaco',
+        link: LINK_ESPACO,
+        titulo: 'Espaço',
         cor: '#364fc7',
         capa: 'espaco',
-        baralhos: 16,
-        atividades: 465,
-        temas: 'Espaço, Planetas e Luas, Foguetes, Inventores, Montanhas e Vulcões, Frutas, Vírus, Bactérias, Doenças da História, Pedras e Minerais, Elementos Químicos, Fenômenos da Natureza, Árvores do Mundo, Sondas e Satélites, Flores e Plantas Incríveis.'
+        baralhos: 4,
+        atividades: 117,
+        temas: 'Espaço, Planetas e Luas, Foguetes, Sondas e Satélites.'
     },
     {
-        id: 'mundo',
-        link: LINK_MUNDO,
-        titulo: 'Volta ao Mundo',
+        id: 'ciencia-terra',
+        link: LINK_CIENCIA,
+        titulo: 'Ciência e Terra',
+        cor: '#5f3dc4',
+        capa: 'montanhas-vulcoes',
+        baralhos: 9,
+        atividades: 261,
+        temas: 'Montanhas e Vulcões, Elementos Químicos, Pedras e Minerais, Fenômenos da Natureza, Rios e Lagos, Vírus, Bactérias, Doenças da História e Inventores.'
+    },
+    {
+        id: 'plantas',
+        link: LINK_PLANTAS,
+        titulo: 'Plantas e Alimentos',
+        cor: '#2b8a3e',
+        capa: 'frutas',
+        baralhos: 6,
+        atividades: 171,
+        temas: 'Frutas, Árvores do Mundo, Flores, Plantas Incríveis, Legumes e Verduras.'
+    },
+    {
+        id: 'paises',
+        link: LINK_PAISES,
+        titulo: 'Países do Mundo',
         cor: '#0c8599',
         capa: 'paises',
-        baralhos: 18,
-        atividades: 444,
-        temas: 'Países do Mundo, Américas, Europa, Ásia, África (2), Oceania, Seleções, Construções, Moedas, Esportes Olímpicos, Rios e Lagos, Estádios, Castelos, Capitais, Faróis do Mundo, Instrumentos Musicais e Artes e Pintores.'
+        baralhos: 8,
+        atividades: 156,
+        temas: 'Países do Mundo, Europa, Ásia, Américas, África (2), Oceania e Capitais do Mundo.'
+    },
+    {
+        id: 'cultura',
+        link: LINK_CULTURA,
+        titulo: 'Construções e Cultura',
+        cor: '#b5651d',
+        capa: 'construcoes',
+        baralhos: 7,
+        atividades: 204,
+        temas: 'Construções Famosas, Castelos do Mundo, Faróis do Mundo, Estádios do Mundo, Moedas do Mundo, Instrumentos Musicais e Artes e Pintores.'
     },
     {
         id: 'brasil',
         link: LINK_BRASIL,
-        titulo: 'Brasil',
+        titulo: 'Brasil e Esportes',
         cor: '#2f9e44',
         capa: 'fauna-brasil',
-        baralhos: 7,
-        atividades: 227,
-        temas: 'Fauna do Brasil, Folclore, Parques, Cidades, Esportes do Brasil e Jiu-Jítsu (adulto e infantil).'
+        baralhos: 9,
+        atividades: 283,
+        temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Seleções de Futebol, Jiu-Jítsu (adulto e infantil).'
     },
     {
         id: 'mitologia',
@@ -122,7 +199,7 @@ export const KITS = [
         capa: 'grega',
         baralhos: 4,
         atividades: 113,
-        temas: 'Mitologia Grega, Nórdica, Egípcia e Criaturas Mitológicas.'
+        temas: 'Mitologia Grega, Mitologia Nórdica, Mitologia Egípcia e Criaturas Mitológicas.'
     },
     {
         id: 'corpo',
@@ -130,13 +207,13 @@ export const KITS = [
         titulo: 'Corpo Humano',
         cor: '#c62828',
         capa: 'corpo-humano',
-        baralhos: 1,
-        atividades: 40,
-        temas: 'Trunfo Corpo Humano, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe, gestação mês a mês e atividades do atlas (colorir, ligue, quiz e quebra-cabeça) e máscaras de caveira, músculos e cérebro.'
-    },
+        baralhos: 4,
+        atividades: 127,
+        temas: 'Trunfos Corpo Humano, Ossos Humanos, Órgãos do Corpo e Músculos, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe, gestação mês a mês e atividades do atlas (colorir, ligue, quiz e quebra-cabeça) e máscaras de caveira, músculos e cérebro.'
+    }
 ]
 
-export const COMPLETA = {baralhos: 91, atividades: 2608}
+export const COMPLETA = {baralhos: 97, atividades: 2780}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -177,6 +254,7 @@ export const FAQ = [
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
+    '<li><b>07/12/2026:</b> <b>Legumes</b> e <b>Verduras</b> (Kit Espaço e Ciência), <b>Ossos Humanos</b>, <b>Órgãos do Corpo</b> e <b>Músculos</b> (Kit Corpo Humano) e <b>Primatas</b> (Kit Bichos Selvagens). <b><i>Quem já comprou continua com tudo o que recebeu.</i></b></li>' +
     '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4 </b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado no Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: 30 dias longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
     '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b>, <b>Fenômenos da Natureza</b> e <b>Sondas e Satélites</b> (Kit Espaço e Ciência), <b>Raças de Cavalos</b> (Kit Bichos do Mundo) e <b>Faróis do Mundo</b> (Kit Volta ao Mundo).</li>' +
     '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
