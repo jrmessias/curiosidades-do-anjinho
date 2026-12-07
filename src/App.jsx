@@ -238,7 +238,7 @@ export default function App() {
               <motion.div className="rotulo" variants={item}>Melhor oferta</motion.div>
               <motion.h2 variants={item}>Coleção Completa</motion.h2>
               <ul>
-                <motion.li variants={item}><b>Os 9 kits</b> em um só pedido</motion.li>
+                <motion.li variants={item}><b>Os {KITS.length} kits</b> em um só pedido</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
