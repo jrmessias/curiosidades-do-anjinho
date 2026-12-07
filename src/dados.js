@@ -207,13 +207,13 @@ export const KITS = [
         titulo: 'Corpo Humano',
         cor: '#c62828',
         capa: 'corpo-humano',
-        baralhos: 4,
-        atividades: 127,
-        temas: 'Trunfos Corpo Humano, Ossos Humanos, Órgãos do Corpo e Músculos, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe, gestação mês a mês e atividades do atlas (colorir, ligue, quiz e quebra-cabeça) e máscaras de caveira, músculos e cérebro.'
+        baralhos: 6,
+        atividades: 185,
+        temas: 'Trunfos Corpo Humano, Ossos Humanos, Órgãos do Corpo, Músculos, Dentes e Sentidos, Atlas dos 10 sistemas, esqueleto com o nome de cada osso, órgãos em detalhe, gestação mês a mês e atividades do atlas (colorir, ligue, quiz e quebra-cabeça) e máscaras de caveira, músculos e cérebro.'
     }
 ]
 
-export const COMPLETA = {baralhos: 99, atividades: 2838}
+export const COMPLETA = {baralhos: 101, atividades: 2896}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -255,7 +255,7 @@ export const FAQ = [
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
     '<li><b>07/12/2026:</b> Kits reorganizados por tema. Kits novos: <b>Kit Aves</b> (Aves, Pássaros e Corujas e Aves de Rapina), <b>Kit Insetos e Aranhas</b>, <b>Kit Pets e Fazenda</b> (Cães, Gatos, Cavalos e Fazenda), <b>Kit Forças Armadas</b> (Tanques, Caças, Navios e Helicópteros Militares), <b>Kit Espaço</b> (Planetas, Foguetes, Sondas e Satélites), <b>Kit Plantas e Alimentos</b> (Frutas, Árvores, Flores, Legumes e Verduras) e <b>Kit Construções e Cultura</b> (Construções, Castelos, Faróis, Moedas e Artes). '+
-    'Baralhos novos: Ossos, Órgãos e Músculos no <b>Kit Corpo Humano</b>; Primatas e Animais da Amazônia no <b>Kit Bichos Selvagens</b>. <i>Quem já comprou continua com tudo o que recebeu.</i></li>' +
+    'Baralhos novos: Ossos, Órgãos, Músculos, Dentes e Sentidos no <b>Kit Corpo Humano</b>; Primatas e Animais da Amazônia no <b>Kit Bichos Selvagens</b>. <i>Quem já comprou continua com tudo o que recebeu.</i></li>' +
     '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4 </b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado no Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: 30 dias longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
     '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b>, <b>Fenômenos da Natureza</b> e <b>Sondas e Satélites</b> (Kit Espaço e Ciência), <b>Raças de Cavalos</b> (Kit Bichos do Mundo) e <b>Faróis do Mundo</b> (Kit Volta ao Mundo).</li>' +
     '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
