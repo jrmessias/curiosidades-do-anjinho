@@ -2,6 +2,9 @@
 export const PRECO_KIT = 10.90        // preco de cada kit tematico, em reais
 export const PRECO_COMPLETA = 69.90     // preco da Colecao Completa, em reais
 export const PRECO_DESAFIO = 22.90    // preco do Desafio de Ferias avulso (bonus gratis na Colecao Completa)
+export const PRECO_COLORIR = 10.90  // preco de cada kit Pintura e Curiosidade (categoria)
+export const PRECO_COLORIR_COLECAO = 39.90  // colecao completa Pintura e Curiosidade (todas as categorias)
+export const PRECO_PERSONAGENS = 14.90  // preco do caderno Fabrica de Personagens (incluso no Desafio, fora da Completa)
 export const PRECO_TRUNFO = 22.90     // preco da Colecao Trunfo (so os jogos de Trunfo, sem as atividades)
 
 // links de checkout da Cakto (https://...). Vazio = botao "Em breve" no lugar do botao de compra
@@ -23,6 +26,10 @@ export const LINK_MITOLOGIA = 'https://pay.cakto.com.br/vir8rtw_1380428'
 export const LINK_CORPO = 'https://pay.cakto.com.br/qwtohor_1391406'
 export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
 export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'
+export const LINK_COLORIR_BRASIL = 'https://pay.cakto.com.br/v2xqqk8_1431558'  // Bichos do Brasil (ativo desde 08/12)
+export const LINK_COLORIR_DINOS = 'https://pay.cakto.com.br/3bg7t6x_1432452'  // Dinossauros (ativo desde 08/12)
+export const LINK_COLORIR_COLECAO = 'https://pay.cakto.com.br/wnpe5a4_1434962'  // Colecao completa (ativa desde 08/12)
+export const LINK_PERSONAGENS = 'https://pay.cakto.com.br/w6ax55i_1429664'  // Fabrica de Personagens (ativar na Cakto antes do deploy)
 export const LINK_TRUNFO = 'https://pay.cakto.com.br/ks4mib9_1403753'  // Colecao Trunfo
 
 // checklists: 4 pacotes (PRECO_PACOTE_CHK cada) ou o Checklists Completo
@@ -49,7 +56,7 @@ export const brl = (v) => v.toLocaleString('pt-BR', {
     minimumFractionDigits: Number.isInteger(v) ? 0 : 2
 })
 
-// Numeros de contar() em marketing/gerar.py (07/12/2026). Atualize aqui quando entrar baralho ou material novo.
+// Numeros de contar() em marketing/gerar.py (08/12/2026). Atualize aqui quando entrar baralho ou material novo.
 export const KITS = [
     {
         id: 'dinossauros',
@@ -58,8 +65,8 @@ export const KITS = [
         cor: '#5f3dc4',
         capa: 'dinossauros',
         baralhos: 4,
-        atividades: 121,
-        temas: 'Dinossauros (2), Pré-Históricos e Animais Extintos.'
+        atividades: 125,
+        temas: 'Dinossauros (2), Pré-históricos e Animais Extintos.'
     },
     {
         id: 'fundo-do-mar',
@@ -78,7 +85,7 @@ export const KITS = [
         cor: '#99582a',
         capa: 'felinos',
         baralhos: 9,
-        atividades: 263,
+        atividades: 265,
         temas: 'Felinos, Safári Africano, Madagascar, Primatas, Animais da Amazônia, Cobras, Répteis, Anfíbios e Animais Venenosos.'
     },
     {
@@ -117,9 +124,9 @@ export const KITS = [
         titulo: 'Veículos',
         cor: '#c92a2a',
         capa: 'carros',
-        baralhos: 7,
-        atividades: 206,
-        temas: 'Carros, Aviões, Trens, Motos, Navios, Helicópteros e Máquinas Gigantes.'
+        baralhos: 10,
+        atividades: 296,
+        temas: 'Meios de Transporte, Carros, Aviões, Trens, Motos, Navios, Helicópteros, Máquinas Gigantes, Máquinas Agrícolas e Robôs.'
     },
     {
         id: 'forcas-armadas',
@@ -167,9 +174,9 @@ export const KITS = [
         titulo: 'Países do Mundo',
         cor: '#0c8599',
         capa: 'paises',
-        baralhos: 8,
-        atividades: 156,
-        temas: 'Países do Mundo, Europa, Ásia, Américas, África (2), Oceania e Capitais do Mundo.'
+        baralhos: 14,
+        atividades: 313,
+        temas: 'Países do Mundo, Europa, Ásia, Américas, África (2), Oceania, Capitais do Mundo e Bandeiras (6 baralhos, um por continente).'
     },
     {
         id: 'cultura',
@@ -177,9 +184,9 @@ export const KITS = [
         titulo: 'Construções e Cultura',
         cor: '#b5651d',
         capa: 'construcoes',
-        baralhos: 7,
-        atividades: 204,
-        temas: 'Construções Famosas, Castelos do Mundo, Faróis do Mundo, Estádios do Mundo, Moedas do Mundo, Instrumentos Musicais e Artes e Pintores.'
+        baralhos: 9,
+        atividades: 262,
+        temas: 'Construções Famosas, Castelos do Mundo, Faróis do Mundo, Estádios do Mundo, Moedas do Mundo, Instrumentos Musicais, Artes e Pintores, Maravilhas do Mundo e Pontes e Arranha-céus.'
     },
     {
         id: 'brasil',
@@ -188,8 +195,8 @@ export const KITS = [
         cor: '#2f9e44',
         capa: 'fauna-brasil',
         baralhos: 9,
-        atividades: 283,
-        temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Seleções de Futebol, Jiu-Jítsu (adulto e infantil).'
+        atividades: 284,
+        temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Seleções de Futebol e Jiu-Jítsu (adulto e infantil).'
     },
     {
         id: 'mitologia',
@@ -213,7 +220,7 @@ export const KITS = [
     }
 ]
 
-export const COMPLETA = {baralhos: 101, atividades: 2896}
+export const COMPLETA = {baralhos: 112, atividades: 3208}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -225,7 +232,12 @@ export const DESAFIO = [
     'Fichas, caça-palavras e labirintos com fotos reais',
     'Calendário, medalhas e diploma de Campeão das Férias',
     '100 páginas em PDF, com respostas',
+    'Bônus: caderno de desenho Fábrica de Personagens',
 ]
+
+// Fabrica de Personagens: saida/pdf/personagens/fabrica-de-personagens.pdf (gerador personagens/montar.py)
+export const COLORIR_CATEGORIAS = ['Bichos do Brasil', 'Aves', 'Savana', 'Pets', 'Mar e Gelo', 'Répteis', 'Insetos', 'Dinossauros']  // Pintura e Curiosidade: Bichos do Brasil e Dinossauros a venda
+export const PERSONAGENS = ['Retratos da família', 'Bichos misturados', 'Monstrinhos', 'Robôs', 'Cenas inteiras', 'Brincadeiras e certificado']
 
 export const MATERIAIS = [
     ['bingo', 'Bingo', 'Sorteie o nome e marque a foto na cartela.', 'Cartelas de bingo com fotos de dinossauros'],
@@ -254,9 +266,10 @@ export const FAQ = [
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
+    '<li><b>09/12/2026:</b> Novo caderno de desenho <b>Fábrica de Personagens</b>: as crianças escolhem olhos, narizes, bocas, cabelos e roupas numa caixa de peças e montam seus próprios personagens, bichos, monstrinhos e robôs. Vendido avulso e <b><i>incluído no Desafio de Férias</i></b>. O Trunfo de Bandeiras agora é <b>um baralho por continente</b>: Bandeiras das Américas, da Europa, da Ásia, da África 1, da África 2 e Oriente Médio, e da Oceania e Restantes, com as bandeiras de todos os países do mundo e todas as atividades de cada baralho (Kit Países do Mundo). No kit Países do Mundo (Américas), duas páginas novas sobre a <b>Bandeira do Brasil</b>. Trunfos novos: <b>Meios de Transporte</b> (Kit Veículos); <b>Maravilhas do Mundo</b> e <b>Pontes e Arranha-céus</b> (Kit Construções e Cultura); <b>Máquinas Agrícolas</b> (Kit Veículos); e <b>Robôs</b> (Kit Veículos), com todas as atividades de cada baralho. Nova coleção de livros para colorir <b>Pintura e Curiosidade</b>, com o desenho grande, a foto de referência e uma curiosidade de cada bicho. Já disponíveis: <b>Bichos do Brasil</b> (Fauna do Brasil e Animais da Amazônia) e <b>Dinossauros</b> (Dinossauros, Dinossauros 2, Pré-históricos e Extintos); as outras categorias chegam nas próximas atualizações. Ou leve a <b>Coleção completa</b>, com todas as categorias: as novas chegam sem pagar de novo.</li>' +
     '<li><b>07/12/2026:</b> Kits reorganizados por tema. Kits novos: <b>Kit Aves</b> (Aves, Pássaros e Corujas e Aves de Rapina), <b>Kit Insetos e Aranhas</b>, <b>Kit Pets e Fazenda</b> (Cães, Gatos, Cavalos e Fazenda), <b>Kit Forças Armadas</b> (Tanques, Caças, Navios e Helicópteros Militares), <b>Kit Espaço</b> (Planetas, Foguetes, Sondas e Satélites), <b>Kit Plantas e Alimentos</b> (Frutas, Árvores, Flores, Legumes e Verduras) e <b>Kit Construções e Cultura</b> (Construções, Castelos, Faróis, Moedas e Artes). '+
     'Baralhos novos: Ossos, Órgãos, Músculos, Dentes e Sentidos no <b>Kit Corpo Humano</b>; Primatas e Animais da Amazônia no <b>Kit Bichos Selvagens</b>. <i>Quem já comprou continua com tudo o que recebeu.</i></li>' +
-    '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4 </b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe e a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado no Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: 30 dias longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
+    '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4</b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe, a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado ao Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
     '<li><b>02/12/2026:</b> <b>Helicópteros Militares</b> (Kit Veículos e Máquinas), <b>Estádios do Mundo</b> (Kit Volta ao Mundo), <b>Elementos Químicos</b>, <b>Fenômenos da Natureza</b> e <b>Sondas e Satélites</b> (Kit Espaço e Ciência), <b>Raças de Cavalos</b> (Kit Bichos do Mundo) e <b>Faróis do Mundo</b> (Kit Volta ao Mundo).</li>' +
     '<li><b>30/11/2026:</b> <b>Caças e Aviões Militares</b> e <b>Navios de Guerra</b> (Kit Veículos e Máquinas), <b>Rios e Lagos</b>, <b>Castelos do Mundo</b> e <b>Capitais do Mundo</b> (Kit Volta ao Mundo), <b>Pedras e Minerais</b> (Kit Espaço e Ciência) e <b>Jiu-Jítsu Infantil</b> (Kit Brasil).</li>' +
     '</ul>' +

@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO,
+import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -185,7 +185,7 @@ export default function App() {
           <motion.div variants={item}>
             <span className="rotulo">Experimente agora</span>
             <h2>Jogue uma partida de Trunfo Dinossauros</h2>
-            <p>Uma demonstração com 16 cartas, contra o computador. Escolha o número mais forte e ganhe as cartas!</p>
+            <p>Uma demonstração com 16 cartas contra o computador. Escolha o número mais forte e ganhe as cartas!</p>
           </motion.div>
           <motion.a className="btn btn-ouro" href="jogar.html" variants={item} whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>Jogar agora</motion.a>
         </motion.div>
@@ -202,7 +202,7 @@ export default function App() {
               </motion.figure>
             ))}
           </motion.div>
-          <motion.p className="mais" variants={item} {...naTela}>E ainda: álbum de figurinhas, caça-palavras e labirintos, palavras cruzadas, flashcards, jogo da velha, ligue os pontos, mini livro, leitura, matemática, linha do tempo, calendário 2027, marcadores de página, quadro de recompensas e outras.</motion.p>
+          <motion.p className="mais" variants={item} {...naTela}>E ainda: álbum de figurinhas, caça-palavras e labirintos, palavras cruzadas, flashcards, jogo da velha, ligue os pontos, minilivro, leitura, matemática, linha do tempo, calendário 2027, marcadores de página, quadro de recompensas e outras.</motion.p>
         </div>
       </section>
 
@@ -266,7 +266,7 @@ export default function App() {
             viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
             <motion.div variants={grupo} {...naTela}>
               <motion.div className="rotulo" variants={item}>Novo · Férias</motion.div>
-              <motion.h2 variants={item}>Desafio de Férias: 30 dias longe das telas</motion.h2>
+              <motion.h2 variants={item}>Desafio de Férias: longe das telas</motion.h2>
               <motion.p variants={item}>Um plano pronto para as férias: um tema por dia e 3 atividades em cada um. Você não precisa planejar nada. É só imprimir e brincar, de 20 a 30 minutos por dia.</motion.p>
               <ul>
                 {DESAFIO.map((t) => <motion.li key={t} variants={item}>{t}</motion.li>)}
@@ -283,6 +283,86 @@ export default function App() {
               style={{ borderRadius: 18, maxHeight: 560, width: 'auto', maxWidth: '100%', justifySelf: 'center' }}
               initial={{ x: 40, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}
               viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="bloco checklists personagens" id="personagens">
+        <div className="wrap">
+          <div className="chk">
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Novo · Caderno de desenho</motion.div>
+              <motion.h2 variants={item}>Fábrica de Personagens</motion.h2>
+              <motion.p variants={item}>As crianças escolhem as peças e montam seus próprios personagens. Olhos, narizes, bocas, cabelos, chapéus e roupas ficam numa caixa de peças, e cada página traz cabeças e corpos esperando para ganhar vida. O caderno começa no básico e sobe de nível, até bichos misturados, monstrinhos, robôs e cenas inteiras.</motion.p>
+              <motion.ul className="tags" variants={item}>
+                {PERSONAGENS.map((t) => <li key={t}>{t}</li>)}
+              </motion.ul>
+              <motion.p className="obs" variants={item}>Traço preto, pronto para desenhar e colorir. Imprima quantas vezes quiser. <b>Já vem dentro do Desafio de Férias.</b></motion.p>
+              <motion.div className="completo" variants={item}>
+                <div>
+                  <b>Fábrica de Personagens</b>
+                  <span>Caderno de desenho em PDF para imprimir</span>
+                </div>
+                <div className="preco">{brl(PRECO_PERSONAGENS)}</div>
+                {temLink(LINK_PERSONAGENS) ? <motion.a className="btn btn-roxo" href={LINK_PERSONAGENS} whileTap={{ scale: 0.96 }}>Quero o caderno</motion.a> : <EmBreve />}
+              </motion.div>
+            </motion.div>
+            <motion.div className="folhas" variants={grupo} {...naTela}>
+              {[['capa', 'Capa do caderno Fábrica de Personagens'], ['cabelos', 'Página de cabelos curtos com cabeças para desenhar'],
+                ['bicho', 'Página de fantasia de bicho'], ['gato', 'Passo a passo para desenhar um gato']].map(([f, alt], i) => (
+                <motion.img key={f} src={img(`fp-${f}.jpg`)} alt={alt} loading="lazy" variants={item}
+                  style={{ rotate: [-4, 3, -2, 4][i] }} whileHover={{ rotate: 0, scale: 1.05, zIndex: 2 }} transition={mola} />
+              ))}
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bloco checklists colorir" id="colorir">
+        <div className="wrap">
+          <div className="chk">
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Novo · Livros para colorir</motion.div>
+              <motion.h2 variants={item}>Pintura e Curiosidade</motion.h2>
+              <motion.p variants={item}>Livros para colorir com bichos de verdade, separados por categoria. Cada página traz um bicho com o desenho grande para pintar, a foto colorida de referência e uma curiosidade para ler junto. As crianças pintam, aprendem o nome e descobrem como cada bicho vive.</motion.p>
+              <motion.ul className="tags" variants={item}>
+                {COLORIR_CATEGORIAS.map((t) => <li key={t}>{t}</li>)}
+              </motion.ul>
+              <motion.p className="obs" variants={item}>Traço preto, pronto para pintar com lápis, giz ou canetinha. Imprima quantas vezes quiser. <b>Já disponíveis: Bichos do Brasil e Dinossauros. As outras categorias chegam em breve.</b></motion.p>
+              <motion.div className="completo destaque" variants={item}>
+                <div>
+                  <b>Coleção completa</b>
+                  <span>Todas as categorias, as novas chegam sem pagar de novo</span>
+                </div>
+                <div className="preco">{brl(PRECO_COLORIR_COLECAO)}</div>
+                {temLink(LINK_COLORIR_COLECAO) ? <motion.a className="btn btn-roxo" href={LINK_COLORIR_COLECAO} whileTap={{ scale: 0.96 }}>Quero a coleção</motion.a> : <EmBreve />}
+              </motion.div>
+            </motion.div>
+            <motion.div className="folhas" variants={grupo} {...naTela}>
+              {[['capa', 'Capa do livro para colorir Fauna do Brasil'], ['capivara', 'Página da capivara para colorir com foto e curiosidade'],
+                ['queixada', 'Página da queixada para colorir'], ['cachorro', 'Página do cachorro-do-mato para colorir']].map(([f, alt], i) => (
+                <motion.img key={f} src={img(`cb-${f}.jpg`)} alt={alt} loading="lazy" variants={item}
+                  style={{ rotate: [-4, 3, -2, 4][i] }} whileHover={{ rotate: 0, scale: 1.05, zIndex: 2 }} transition={mola} />
+              ))}
+            </motion.div>
+          </div>
+          <motion.div className="kits pacotes" variants={grupo} {...naTela}>
+            {[['brasil', 'Bichos do Brasil', '#2b8a3e', 'Fauna do Brasil e Animais da Amazônia', 2, LINK_COLORIR_BRASIL],
+              ['dinos', 'Dinossauros', '#6741d9', 'Dinossauros, Dinossauros 2, Pré-históricos e Extintos', 4, LINK_COLORIR_DINOS]].map(([id, t, cor, livros, n, link]) => (
+              <motion.article className="kit" key={id} style={{ '--c': cor }} variants={item}
+                whileHover={{ y: -8, boxShadow: '0 18px 30px rgba(31,26,46,.16)' }} transition={mola}>
+                <div className="capa"><img src={img(`kit-cb-${id}.png`)} alt={`Arte do kit para colorir ${t}`} loading="lazy" /></div>
+                <div className="corpo">
+                  <h3>{t}</h3>
+                  <div className="nums"><b>{n}</b> livros para colorir</div>
+                  <div className="temas">{livros}.</div>
+                  <div className="rodape">
+                    <div className="preco">{brl(PRECO_COLORIR)}</div>
+                    {temLink(link) ? <motion.a className="btn" href={link} whileTap={{ scale: 0.95 }}>Quero este</motion.a> : <EmBreve />}
+                  </div>
+                </div>
+              </motion.article>
+            ))}
           </motion.div>
         </div>
       </section>
