@@ -128,6 +128,16 @@ section.bloco{padding:84px 0}
 
 /* checklists */
 .checklists{background:linear-gradient(180deg,var(--creme) 0%,#f7e3f0 50%,#e3eefb 100%)}
+.personagens{background:linear-gradient(180deg,var(--creme) 0%,#e3eefb 50%,#fff3d6 100%)}
+.colorir{background:linear-gradient(180deg,#fff3d6 0%,#e3f5e1 50%,var(--creme) 100%)}
+/* fundo em degrade em cada secao, no estilo da Fabrica e da Pintura; comeca e termina em creme para nao marcar a emenda */
+#como{background:linear-gradient(180deg,var(--creme) 0%,#e3eefb 50%,var(--creme) 100%)}
+.materiais{background:linear-gradient(180deg,var(--creme) 0%,#f7e3f0 50%,var(--creme) 100%)}
+#kits{background:linear-gradient(180deg,var(--creme) 0%,#e3f5e1 50%,var(--creme) 100%)}
+#completa{background:linear-gradient(180deg,var(--creme) 0%,#fff3d6 50%,var(--creme) 100%)}
+#desafio{background:linear-gradient(180deg,var(--creme) 0%,#ffe8d9 50%,var(--creme) 100%)}
+#trunfo{background:linear-gradient(180deg,var(--creme) 0%,#ece3fb 50%,var(--creme) 100%)}
+#faq{background:linear-gradient(180deg,#e3eefb 0%,#f7e3f0 50%,var(--creme) 100%)}
 .chk{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center}
 .chk .rotulo{color:var(--roxo)}
 .chk h2{margin:10px 0 16px}
@@ -141,6 +151,7 @@ section.bloco{padding:84px 0}
 .chk .completo b{font-size:19px;color:var(--roxo-esc)}
 .chk .completo span{font-size:14px;color:var(--suave)}
 .chk .completo .de{text-decoration:line-through}
+.chk .completo.destaque{border-color:var(--roxo-esc);background:#f6f0ff}
 .pacotes{margin-top:44px}
 .pacotes .kit .capa{aspect-ratio:16/9}
 .pacotes .kit .capa img{object-position:50% 50%}
@@ -237,3 +248,14 @@ footer{background:#1a1230;color:rgba(244,234,213,.85);text-align:center;font-siz
 .experimente h2{font-size:clamp(26px,4vw,38px);margin:8px 0}
 .experimente p{margin:0;opacity:.9;max-width:560px}
 .experimente .btn{font-size:19px;min-height:56px;padding:0 36px}
+
+/* Fabrica e Pintura: cor cheia com bolinhas e onda no topo, para marcar que e outro produto */
+#personagens{--cor:#d0e3fb;--forte:#1c64c8}
+#colorir{--cor:#e6f5c4;--forte:#5c940d}
+:is(#personagens,#colorir){position:relative;padding-top:96px;margin-top:40px;
+  background:radial-gradient(color-mix(in srgb,var(--forte) 16%,transparent) 1.6px,transparent 1.8px) 0 0/22px 22px,var(--cor)}
+:is(#personagens,#colorir)::before{content:"";position:absolute;left:0;right:0;top:-39px;height:40px;background:var(--cor);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V20Q150 0 300 20T600 20T900 20T1200 20V40Z'/%3E%3C/svg%3E") 0 0/100% 100%;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V20Q150 0 300 20T600 20T900 20T1200 20V40Z'/%3E%3C/svg%3E") 0 0/100% 100%}
+/* espaco entre a Pintura (verde) e o cartao da Colecao Trunfo, que tem paddingTop 0 no JSX */
+#trunfo{padding-top:64px!important}
