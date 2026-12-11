@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS,
+import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -328,7 +328,7 @@ export default function App() {
               <motion.ul className="tags" variants={item}>
                 {COLORIR_CATEGORIAS.map((t) => <li key={t}>{t}</li>)}
               </motion.ul>
-              <motion.p className="obs" variants={item}>Traço preto, pronto para pintar com lápis, giz ou canetinha. Imprima quantas vezes quiser. <b>Já disponíveis: Bichos do Brasil e Dinossauros. As outras categorias chegam em breve.</b></motion.p>
+              <motion.p className="obs" variants={item}>Traço preto, pronto para pintar com lápis, giz ou canetinha. Imprima quantas vezes quiser. <b>Já disponíveis: Bichos do Brasil, Dinossauros, Répteis e Anfíbios, Aves, Pets e Fazenda, Savana e Insetos e Aranhas. Mar e Gelo chega em breve.</b></motion.p>
               <motion.div className="completo destaque" variants={item}>
                 <div>
                   <b>Coleção completa</b>
@@ -348,7 +348,12 @@ export default function App() {
           </div>
           <motion.div className="kits pacotes" variants={grupo} {...naTela}>
             {[['brasil', 'Bichos do Brasil', '#2b8a3e', 'Fauna do Brasil e Animais da Amazônia', 2, LINK_COLORIR_BRASIL],
-              ['dinos', 'Dinossauros', '#6741d9', 'Dinossauros, Dinossauros 2, Pré-históricos e Extintos', 4, LINK_COLORIR_DINOS]].map(([id, t, cor, livros, n, link]) => (
+              ['dinos', 'Dinossauros', '#6741d9', 'Dinossauros, Dinossauros 2, Pré-históricos e Extintos', 4, LINK_COLORIR_DINOS],
+              ['repteis', 'Répteis e Anfíbios', '#0b7285', 'Répteis, Cobras, Anfíbios e Venenosos', 4, LINK_COLORIR_REPTEIS],
+              ['aves', 'Aves', '#1971c2', 'Aves, Aves 2, Corujas e Aves de Rapina, Pássaros e Pássaros 2', 5, LINK_COLORIR_AVES],
+              ['pets', 'Pets e Fazenda', '#e67700', 'Cães, Cães 2, Raças de Gatos, Raças de Cavalos e Animais da Fazenda', 5, LINK_COLORIR_PETS],
+              ['savana', 'Savana', '#a5700a', 'Safári Africano, Felinos, Primatas e Madagascar', 4, LINK_COLORIR_SAVANA],
+              ['insetos', 'Insetos e Aranhas', '#5c940d', 'Insetos, Insetos 2, Insetos 3, Insetos 4 e Aranhas', 5, LINK_COLORIR_INSETOS]].map(([id, t, cor, livros, n, link]) => (
               <motion.article className="kit" key={id} style={{ '--c': cor }} variants={item}
                 whileHover={{ y: -8, boxShadow: '0 18px 30px rgba(31,26,46,.16)' }} transition={mola}>
                 <div className="capa"><img src={img(`kit-cb-${id}.png`)} alt={`Arte do kit para colorir ${t}`} loading="lazy" /></div>

@@ -28,6 +28,11 @@ export const LINK_COMPLETA = 'https://pay.cakto.com.br/33m63tk_1380435'
 export const LINK_DESAFIO = 'https://pay.cakto.com.br/c28sk6s_1402538'
 export const LINK_COLORIR_BRASIL = 'https://pay.cakto.com.br/v2xqqk8_1431558'  // Bichos do Brasil (ativo desde 08/12)
 export const LINK_COLORIR_DINOS = 'https://pay.cakto.com.br/3bg7t6x_1432452'  // Dinossauros (ativo desde 08/12)
+export const LINK_COLORIR_REPTEIS = 'https://pay.cakto.com.br/7rg2gnz_1437951'  // Répteis e Anfíbios (ativo desde 09/12)
+export const LINK_COLORIR_AVES = 'https://pay.cakto.com.br/3bnsv57_1441169'  // Aves (ativo desde 09/12)
+export const LINK_COLORIR_PETS = 'https://pay.cakto.com.br/easx4x3_1442856'  // Pets e Fazenda (ativo desde 10/12)
+export const LINK_COLORIR_SAVANA = 'https://pay.cakto.com.br/ibpjuqu_1450362'  // Savana (ativo desde 11/12)
+export const LINK_COLORIR_INSETOS = 'https://pay.cakto.com.br/rz43osw_1450363'  // Insetos e Aranhas (ativo desde 11/12)
 export const LINK_COLORIR_COLECAO = 'https://pay.cakto.com.br/wnpe5a4_1434962'  // Colecao completa (ativa desde 08/12)
 export const LINK_PERSONAGENS = 'https://pay.cakto.com.br/w6ax55i_1429664'  // Fabrica de Personagens (ativar na Cakto antes do deploy)
 export const LINK_TRUNFO = 'https://pay.cakto.com.br/ks4mib9_1403753'  // Colecao Trunfo
@@ -85,7 +90,7 @@ export const KITS = [
         cor: '#99582a',
         capa: 'felinos',
         baralhos: 9,
-        atividades: 265,
+        atividades: 268,
         temas: 'Felinos, Safári Africano, Madagascar, Primatas, Animais da Amazônia, Cobras, Répteis, Anfíbios e Animais Venenosos.'
     },
     {
@@ -95,7 +100,7 @@ export const KITS = [
         cor: '#0b7285',
         capa: 'aves',
         baralhos: 5,
-        atividades: 147,
+        atividades: 150,
         temas: 'Aves (2), Pássaros (2) e Corujas e Aves de Rapina.'
     },
     {
@@ -154,9 +159,9 @@ export const KITS = [
         titulo: 'Ciência e Terra',
         cor: '#5f3dc4',
         capa: 'montanhas-vulcoes',
-        baralhos: 9,
-        atividades: 261,
-        temas: 'Montanhas e Vulcões, Elementos Químicos, Pedras e Minerais, Fenômenos da Natureza, Rios e Lagos, Vírus, Bactérias, Doenças da História e Inventores.'
+        baralhos: 11,
+        atividades: 319,
+        temas: 'Montanhas e Vulcões, Elementos Químicos, Pedras e Minerais, Fenômenos da Natureza, Rios e Lagos, Vírus, Bactérias, Doenças da História, Inventores, Nuvens e Clima e Cogumelos e Fungos.'
     },
     {
         id: 'plantas',
@@ -204,9 +209,9 @@ export const KITS = [
         titulo: 'Mitologia',
         cor: '#e67700',
         capa: 'grega',
-        baralhos: 4,
-        atividades: 113,
-        temas: 'Mitologia Grega, Mitologia Nórdica, Mitologia Egípcia e Criaturas Mitológicas.'
+        baralhos: 5,
+        atividades: 142,
+        temas: 'Mitologia Grega, Mitologia Nórdica, Mitologia Egípcia, Criaturas Mitológicas e Dragões.'
     },
     {
         id: 'corpo',
@@ -220,7 +225,7 @@ export const KITS = [
     }
 ]
 
-export const COMPLETA = {baralhos: 112, atividades: 3208}
+export const COMPLETA = {baralhos: 115, atividades: 3301}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -236,7 +241,7 @@ export const DESAFIO = [
 ]
 
 // Fabrica de Personagens: saida/pdf/personagens/fabrica-de-personagens.pdf (gerador personagens/montar.py)
-export const COLORIR_CATEGORIAS = ['Bichos do Brasil', 'Aves', 'Savana', 'Pets', 'Mar e Gelo', 'Répteis', 'Insetos', 'Dinossauros']  // Pintura e Curiosidade: Bichos do Brasil e Dinossauros a venda
+export const COLORIR_CATEGORIAS = ['Bichos do Brasil', 'Aves', 'Savana', 'Pets e Fazenda', 'Mar e Gelo', 'Répteis e Anfíbios', 'Insetos e Aranhas', 'Dinossauros']  // Pintura e Curiosidade: todas a venda menos Mar e Gelo (11/12)
 export const PERSONAGENS = ['Retratos da família', 'Bichos misturados', 'Monstrinhos', 'Robôs', 'Cenas inteiras', 'Brincadeiras e certificado']
 
 export const MATERIAIS = [
@@ -266,7 +271,8 @@ export const FAQ = [
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
-    '<li><b>09/12/2026:</b> Novo caderno de desenho <b>Fábrica de Personagens</b>: as crianças escolhem olhos, narizes, bocas, cabelos e roupas numa caixa de peças e montam seus próprios personagens, bichos, monstrinhos e robôs. Vendido avulso e <b><i>incluído no Desafio de Férias</i></b>. O Trunfo de Bandeiras agora é <b>um baralho por continente</b>: Bandeiras das Américas, da Europa, da Ásia, da África 1, da África 2 e Oriente Médio, e da Oceania e Restantes, com as bandeiras de todos os países do mundo e todas as atividades de cada baralho (Kit Países do Mundo). No kit Países do Mundo (Américas), duas páginas novas sobre a <b>Bandeira do Brasil</b>. Trunfos novos: <b>Meios de Transporte</b> (Kit Veículos); <b>Maravilhas do Mundo</b> e <b>Pontes e Arranha-céus</b> (Kit Construções e Cultura); <b>Máquinas Agrícolas</b> (Kit Veículos); e <b>Robôs</b> (Kit Veículos), com todas as atividades de cada baralho. Nova coleção de livros para colorir <b>Pintura e Curiosidade</b>, com o desenho grande, a foto de referência e uma curiosidade de cada bicho. Já disponíveis: <b>Bichos do Brasil</b> (Fauna do Brasil e Animais da Amazônia) e <b>Dinossauros</b> (Dinossauros, Dinossauros 2, Pré-históricos e Extintos); as outras categorias chegam nas próximas atualizações. Ou leve a <b>Coleção completa</b>, com todas as categorias: as novas chegam sem pagar de novo.</li>' +
+    '<li><b>11/12/2026:</b> Trunfos novos: <b>Nuvens e Clima</b> e <b>Cogumelos e Fungos</b> (Kit Ciência e Terra); e <b>Dragões</b> (Kit Mitologia), com todas as atividades de cada baralho. Pintura e Curiosidade ganhou quatro categorias novas: <b>Aves</b> (Aves, Aves 2, Corujas e Aves de Rapina, Pássaros e Pássaros 2), <b>Pets e Fazenda</b> (Cães, Cães 2, Raças de Gatos, Raças de Cavalos e Animais da Fazenda), <b>Savana</b> (Safári Africano, Felinos, Primatas e Madagascar) e <b>Insetos e Aranhas</b> (Insetos, Insetos 2, Insetos 3, Insetos 4 e Aranhas). Quem tem a Coleção completa já recebe sem pagar de novo.</li>' +
+    '<li><b>09/12/2026:</b> Novo caderno de desenho <b>Fábrica de Personagens</b>: as crianças escolhem olhos, narizes, bocas, cabelos e roupas numa caixa de peças e montam seus próprios personagens, bichos, monstrinhos e robôs. Vendido avulso e <b><i>incluído no Desafio de Férias</i></b>. O Trunfo de Bandeiras agora é <b>um baralho por continente</b>: Bandeiras das Américas, da Europa, da Ásia, da África 1, da África 2 e Oriente Médio, e da Oceania e Restantes, com as bandeiras de todos os países do mundo e todas as atividades de cada baralho (Kit Países do Mundo). No kit Países do Mundo (Américas), duas páginas novas sobre a <b>Bandeira do Brasil</b>. Trunfos novos: <b>Meios de Transporte</b> (Kit Veículos); <b>Maravilhas do Mundo</b> e <b>Pontes e Arranha-céus</b> (Kit Construções e Cultura); <b>Máquinas Agrícolas</b> (Kit Veículos); e <b>Robôs</b> (Kit Veículos), com todas as atividades de cada baralho. Nova coleção de livros para colorir <b>Pintura e Curiosidade</b>, com o desenho grande, a foto de referência e uma curiosidade de cada bicho. Já disponíveis: <b>Bichos do Brasil</b> (Fauna do Brasil e Animais da Amazônia), <b>Dinossauros</b> (Dinossauros, Dinossauros 2, Pré-históricos e Extintos) e <b>Répteis e Anfíbios</b> (Répteis, Cobras, Anfíbios e Venenosos); as outras categorias chegam nas próximas atualizações. Ou leve a <b>Coleção completa</b>, com todas as categorias: as novas chegam sem pagar de novo.</li>' +
     '<li><b>07/12/2026:</b> Kits reorganizados por tema. Kits novos: <b>Kit Aves</b> (Aves, Pássaros e Corujas e Aves de Rapina), <b>Kit Insetos e Aranhas</b>, <b>Kit Pets e Fazenda</b> (Cães, Gatos, Cavalos e Fazenda), <b>Kit Forças Armadas</b> (Tanques, Caças, Navios e Helicópteros Militares), <b>Kit Espaço</b> (Planetas, Foguetes, Sondas e Satélites), <b>Kit Plantas e Alimentos</b> (Frutas, Árvores, Flores, Legumes e Verduras) e <b>Kit Construções e Cultura</b> (Construções, Castelos, Faróis, Moedas e Artes). '+
     'Baralhos novos: Ossos, Órgãos, Músculos, Dentes e Sentidos no <b>Kit Corpo Humano</b>; Primatas e Animais da Amazônia no <b>Kit Bichos Selvagens</b>. <i>Quem já comprou continua com tudo o que recebeu.</i></li>' +
     '<li><b>04/12/2026:</b> <b>Dinossauros 2</b> (Kit Dinossauros), <b>Raças de Gatos</b>, <b>Aves 2</b>, <b>Pássaros 2</b>, <b>Insetos 3 e 4</b>, <b>Cães 2</b> (Kit Bichos do Mundo), <b>Instrumentos Musicais</b>, <b>Artes e Pintores</b> (Kit Volta ao Mundo), <b>Peixes 2</b> (Kit Fundo do Mar), <b>Árvores do Mundo</b>, <b>Flores</b> e <b>Plantas Incríveis</b> (Kit Espaço e Ciência). Novas <b>Máscaras para recortar</b>: 44 máscaras, cada uma em duas versões, colorida e para colorir. Novo <b>Kit Corpo Humano</b> com Trunfo e Atlas, com os 10 sistemas do corpo, o esqueleto com o nome de cada osso (inteiro e em 6 partes), 11 páginas de órgãos em detalhe, a gestação mês a mês e atividades do Atlas. E o jogo novo <b>Quem é Quem?</b>, em todos os baralhos. Os Trunfos de bichos e plantas agora mostram o <b>nome científico</b> de cada espécie, também adicionado ao Guia de Campo em itálico, como nos livros de biologia. Novo <b>Desafio de Férias: longe das telas</b>, com um tema por dia, 3 atividades em cada, calendário, medalhas e diploma. <b><i>Grátis para quem tem a Coleção Completa.</i></b></li>' +
