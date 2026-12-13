@@ -71,7 +71,7 @@ export const KITS = [
         cor: '#5f3dc4',
         capa: 'dinossauros',
         baralhos: 4,
-        atividades: 125,
+        atividades: 129,
         temas: 'Dinossauros (2), Pré-históricos e Animais Extintos.'
     },
     {
@@ -81,7 +81,7 @@ export const KITS = [
         cor: '#1971c2',
         capa: 'tubaroes',
         baralhos: 8,
-        atividades: 233,
+        atividades: 249,
         temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos, Animais do Ártico e Animais da Antártida.'
     },
     {
@@ -91,7 +91,7 @@ export const KITS = [
         cor: '#99582a',
         capa: 'felinos',
         baralhos: 9,
-        atividades: 268,
+        atividades: 281,
         temas: 'Felinos, Safári Africano, Madagascar, Primatas, Animais da Amazônia, Cobras, Répteis, Anfíbios e Animais Venenosos.'
     },
     {
@@ -101,7 +101,7 @@ export const KITS = [
         cor: '#0b7285',
         capa: 'aves',
         baralhos: 5,
-        atividades: 150,
+        atividades: 157,
         temas: 'Aves (2), Pássaros (2) e Corujas e Aves de Rapina.'
     },
     {
@@ -111,7 +111,7 @@ export const KITS = [
         cor: '#66a80f',
         capa: 'insetos',
         baralhos: 5,
-        atividades: 145,
+        atividades: 155,
         temas: 'Insetos (4) e Aranhas.'
     },
     {
@@ -121,7 +121,7 @@ export const KITS = [
         cor: '#e8590c',
         capa: 'caes',
         baralhos: 5,
-        atividades: 146,
+        atividades: 156,
         temas: 'Cães (2), Raças de Gatos, Raças de Cavalos e Animais da Fazenda.'
     },
     {
@@ -201,7 +201,7 @@ export const KITS = [
         cor: '#2f9e44',
         capa: 'fauna-brasil',
         baralhos: 9,
-        atividades: 284,
+        atividades: 285,
         temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Seleções de Futebol e Jiu-Jítsu (adulto e infantil).'
     },
     {
@@ -226,7 +226,7 @@ export const KITS = [
     }
 ]
 
-export const COMPLETA = {baralhos: 115, atividades: 3301}
+export const COMPLETA = {baralhos: 115, atividades: 3362}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
