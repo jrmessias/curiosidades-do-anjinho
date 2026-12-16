@@ -242,7 +242,7 @@ export default function App() {
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
-                <motion.li variants={item}><b>Bônus:</b> Desafio de Férias</motion.li>
+                <motion.li variants={item}><b>Bônus:</b> Desafio de Férias e Guia de Nós</motion.li>
               </ul>
               <motion.div className="valor" variants={item}>
                 <span className="de">{brl(KITS.length * PRECO_KIT)} nos kits separados</span>
