@@ -70,7 +70,7 @@ section.bloco{padding:84px 0}
 
 /* materiais */
 .materiais{background:linear-gradient(180deg,#fff 0%,#fff 55%,#fbf5e6 100%)}
-.mats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mats{display:flex;flex-wrap:wrap;justify-content:center;gap:22px} .mats>.mat{flex:0 0 calc((100% - 44px)/3)}  /* flex: item que sobra na última linha fica centralizado */
 .mat{margin:0;background:var(--creme-2);border-radius:18px;padding:14px;border:1px solid #ece0c4}
 .mat img{border-radius:8px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;background:#fff;border:1px solid #e9e1cf}
 .mat figcaption{padding:12px 4px 2px}
@@ -224,7 +224,7 @@ footer{background:#1a1230;color:rgba(244,234,213,.85);text-align:center;font-siz
   .historia p{font-size:18px}
   section.bloco{padding:60px 0}
   .passos,.mats{grid-template-columns:1fr}
-  .mats{gap:16px}
+  .mats{gap:16px} .mats>.mat{flex-basis:100%}
   .kits{grid-template-columns:1fr}
   .kit{flex-direction:row;border-top:0;border-left:6px solid var(--c)}
   .kit .capa{width:38%;flex:none;aspect-ratio:auto}

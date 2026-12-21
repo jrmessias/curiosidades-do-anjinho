@@ -253,6 +253,7 @@ export const MATERIAIS = [
     ['domino', 'Dominó', 'Junte cada nome à sua figura.', 'Peças de dominó com nome e foto'],
     ['poster', 'Pôster', 'Para pendurar no quarto.', 'Pôster com os dinossauros por grupo'],
     ['memoria', 'Memória', 'Junte cada foto ao seu nome.', 'Jogo da memória de dinossauros'],
+    ['infografico', 'Infográfico', 'Uma página por bicho, com números e comparação de tamanho.', 'Infográfico do tiranossauro com números e comparação de tamanho'],
 ]
 
 export const PASSOS = [
