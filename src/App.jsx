@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS,
+import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS, BANDEIRAS, PRECO_BANDEIRAS, LINK_BANDEIRAS,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -241,6 +241,7 @@ export default function App() {
                 <motion.li variants={item}><b>Os {KITS.length} kits</b> em um só pedido</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
+                <motion.li variants={item}>As cartas <b>Volta ao Mundo em Bandeiras</b></motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
                 <motion.li variants={item}><b>Bônus:</b> Desafio de Férias e Guia de Nós</motion.li>
               </ul>
@@ -284,6 +285,37 @@ export default function App() {
               initial={{ x: 40, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}
               viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
           </motion.div>
+        </div>
+      </section>
+
+      <section className="bloco checklists" id="bandeiras">
+        <div className="wrap">
+          <div className="chk">
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Novo · Cartas de bandeiras</motion.div>
+              <motion.h2 variants={item}>Volta ao Mundo em Bandeiras</motion.h2>
+              <motion.p variants={item}>Que bandeira é esta? De um lado da carta, a bandeira inteira. Do outro, o mapa, a capital, a população e uma curiosidade para ler junto. As crianças começam pelos estados do Brasil e viajam por todos os continentes, uma carta de cada vez.</motion.p>
+              <motion.ul className="tags" variants={item}>
+                {BANDEIRAS.map((t) => <li key={t}>{t}</li>)}
+              </motion.ul>
+              <motion.p className="obs" variants={item}>Cada baralho vem com a caixa para montar e três jeitos de brincar. Imprima quantas vezes quiser. <b>Já vem dentro da Coleção Completa.</b></motion.p>
+              <motion.div className="completo" variants={item}>
+                <div>
+                  <b>Volta ao Mundo em Bandeiras</b>
+                  <span>Seis baralhos em PDF para imprimir</span>
+                </div>
+                <div className="preco">{brl(PRECO_BANDEIRAS)}</div>
+                {temLink(LINK_BANDEIRAS) ? <motion.a className="btn btn-roxo" href={LINK_BANDEIRAS} whileTap={{ scale: 0.96 }}>Quero as cartas</motion.a> : <EmBreve />}
+              </motion.div>
+            </motion.div>
+            <motion.div className="folhas" variants={grupo} {...naTela}>
+              {[['brasil', 'Carta com a bandeira do Brasil'], ['japao', 'Verso da carta do Japão, com mapa, capital e curiosidade'],
+                ['bahia', 'Verso da carta da Bahia, com mapa, capital e curiosidade'], ['africa-do-sul', 'Carta com a bandeira da África do Sul']].map(([f, alt], i) => (
+                <motion.img key={f} src={img(`vb-${f}.jpg`)} alt={alt} loading="lazy" variants={item}
+                  style={{ rotate: [-4, 3, -2, 4][i] }} whileHover={{ rotate: 0, scale: 1.05, zIndex: 2 }} transition={mola} />
+              ))}
+            </motion.div>
+          </div>
         </div>
       </section>
 
