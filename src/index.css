@@ -250,11 +250,13 @@ footer{background:#1a1230;color:rgba(244,234,213,.85);text-align:center;font-siz
 .experimente .btn{font-size:19px;min-height:56px;padding:0 36px}
 
 /* Fabrica e Pintura: cor cheia com bolinhas e onda no topo, para marcar que e outro produto */
+#bandeiras{--cor:#ffe3c2;--forte:#d9480f}
+#bandeiras .folhas img{border-radius:5.6%/4%}
 #personagens{--cor:#d0e3fb;--forte:#1c64c8}
 #colorir{--cor:#e6f5c4;--forte:#5c940d}
-:is(#personagens,#colorir){position:relative;padding-top:96px;margin-top:40px;
+:is(#bandeiras,#personagens,#colorir){position:relative;padding-top:96px;margin-top:40px;
   background:radial-gradient(color-mix(in srgb,var(--forte) 16%,transparent) 1.6px,transparent 1.8px) 0 0/22px 22px,var(--cor)}
-:is(#personagens,#colorir)::before{content:"";position:absolute;left:0;right:0;top:-39px;height:40px;background:var(--cor);
+:is(#bandeiras,#personagens,#colorir)::before{content:"";position:absolute;left:0;right:0;top:-39px;height:40px;background:var(--cor);
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V20Q150 0 300 20T600 20T900 20T1200 20V40Z'/%3E%3C/svg%3E") 0 0/100% 100%;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V20Q150 0 300 20T600 20T900 20T1200 20V40Z'/%3E%3C/svg%3E") 0 0/100% 100%}
 /* espaco entre a Pintura (verde) e o cartao da Colecao Trunfo, que tem paddingTop 0 no JSX */
