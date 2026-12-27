@@ -242,6 +242,7 @@ export default function App() {
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>As cartas <b>Volta ao Mundo em Bandeiras</b></motion.li>
+                <motion.li variants={item}>O <b>Guia de Curiosidades</b>, com uma folha para cada baralho</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
                 <motion.li variants={item}><b>Bônus:</b> Desafio de Férias e Guia de Nós</motion.li>
               </ul>
