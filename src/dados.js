@@ -82,9 +82,9 @@ export const KITS = [
         titulo: 'Mar e Gelo',
         cor: '#1971c2',
         capa: 'tubaroes',
-        baralhos: 8,
-        atividades: 249,
-        temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos, Animais do Ártico e Animais da Antártida.'
+        baralhos: 9,
+        atividades: 280,
+        temas: 'Tubarões, Vida Marinha, Peixes (2), Mamíferos Marinhos, Crustáceos e Moluscos, Criaturas das Profundezas, Animais do Ártico e Animais da Antártida.'
     },
     {
         id: 'selvagens',
@@ -92,9 +92,9 @@ export const KITS = [
         titulo: 'Bichos Selvagens',
         cor: '#99582a',
         capa: 'felinos',
-        baralhos: 20,
-        atividades: 613,
-        temas: 'Felinos (2), Safári Africano, Madagascar, Galápagos, Primatas, Animais da Amazônia, Animais do Deserto, Animais das Montanhas, Ursos e Lobos, Bichos Noturnos, Roedores e Coelhos, Tartarugas e Jabutis, Recordistas do Reino Animal, Cobras (2), Répteis (2), Anfíbios e Animais Venenosos.'
+        baralhos: 21,
+        atividades: 644,
+        temas: 'Felinos (2), Safári Africano, Madagascar, Galápagos, Animais da Austrália, Primatas, Animais da Amazônia, Animais do Deserto, Animais das Montanhas, Ursos e Lobos, Bichos Noturnos, Roedores e Coelhos, Tartarugas e Jabutis, Recordistas do Reino Animal, Cobras (2), Répteis (2), Anfíbios e Animais Venenosos.'
     },
     {
         id: 'aves',
@@ -202,9 +202,9 @@ export const KITS = [
         titulo: 'Brasil e Esportes',
         cor: '#2f9e44',
         capa: 'fauna-brasil',
-        baralhos: 11,
-        atividades: 344,
-        temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Seleções de Futebol, Carros de Corrida, Recordes Humanos e Jiu-Jítsu (adulto e infantil).'
+        baralhos: 12,
+        atividades: 373,
+        temas: 'Fauna do Brasil, Folclore Brasileiro, Biomas e Parques do Brasil, Cidades do Brasil, Esportes do Brasil, Esportes Olímpicos, Esportes Radicais, Seleções de Futebol, Carros de Corrida, Recordes Humanos e Jiu-Jítsu (adulto e infantil).'
     },
     {
         id: 'mitologia',
@@ -212,9 +212,9 @@ export const KITS = [
         titulo: 'Mitologia',
         cor: '#e67700',
         capa: 'grega',
-        baralhos: 5,
-        atividades: 142,
-        temas: 'Mitologia Grega, Mitologia Nórdica, Mitologia Egípcia, Criaturas Mitológicas e Dragões.'
+        baralhos: 6,
+        atividades: 171,
+        temas: 'Mitologia Grega, Mitologia Nórdica, Mitologia Egípcia, Mitologia Japonesa, Criaturas Mitológicas e Dragões.'
     },
     {
         id: 'corpo',
@@ -228,7 +228,7 @@ export const KITS = [
     }
 ]
 
-export const COMPLETA = {baralhos: 146, atividades: 4273}
+export const COMPLETA = {baralhos: 150, atividades: 4393}
 
 // Colecao Trunfo: marketing/drive/Trunfo (python3 marketing/pacotes.py trunfo), 32 cartas por baralho
 export const TRUNFO = {baralhos: COMPLETA.baralhos, cartas: COMPLETA.baralhos * 32}  // mesmos baralhos da Completa
@@ -281,6 +281,7 @@ export const FAQ = [
     ['Qual é o formato dos arquivos?', 'PDF em tamanho A4, que abre no celular, no tablet e no computador.'],
     ['O que tem de novo?', '<p><b>Quem tem o kit ou a Coleção Completa recebe as novidades sem pagar de novo.</b></p>' +
     '<ul>' +
+    '<li><b>28/12/2026:</b> Trunfos novos: <b>Criaturas das Profundezas</b> (Kit Mar e Gelo), <b>Animais da Austrália</b> (Kit Bichos Selvagens), <b>Mitologia Japonesa</b> (Kit Mitologia) e <b>Esportes Radicais</b> (Kit Brasil e Esportes), com todas as atividades de cada baralho. Também corrigimos detalhes de impressão em alguns baralhos: fotos cortadas no bingo, nomes com acento fora do lugar e textos cortados na carta de regras. Se você já baixou Artes e Pintores, Aves 2, Robôs, Criaturas Mitológicas, Faróis, Dragões, Comidas do Mundo, Músculos, Dentes, Órgãos, Cogumelos e Fungos, Nuvens e Clima, Recordes Gigantes, Meios de Transporte ou Máquinas Agrícolas, baixe de novo.</li>' +
     '<li><b>27/12/2026:</b> Trunfos novos: <b>Galápagos</b> (Kit Bichos Selvagens), <b>Computadores Históricos</b> (Kit Ciência e Terra), <b>Brinquedos e Brincadeiras</b> (Kit Construções e Cultura), <b>Cactos e Suculentas</b> (Kit Plantas e Alimentos), <b>Bovinos</b> (Kit Pets e Fazenda), <b>Desertos e Praias</b> (Kit Ciência e Terra), <b>Exploradores e Aventureiros</b> e <b>Civilizações Antigas</b> (Kit Construções e Cultura), <b>Comidas do Mundo</b> (Kit Plantas e Alimentos), <b>Caminhões e Ônibus</b> e <b>Veículos de Emergência</b> (Kit Veículos), <b>Carros de Corrida</b> e <b>Recordes Humanos</b> (Kit Brasil e Esportes) e <b>Recordes Gigantes do Mundo</b> (Kit Ciência e Terra), com todas as atividades de cada baralho. Novo produto <b>Volta ao Mundo em Bandeiras</b>: cartas com a bandeira de um lado e, do outro, mapa, capital, população e uma curiosidade. São seis baralhos, um dos estados do Brasil e um para cada continente, cada um com sua caixa e três jeitos de brincar. Vendido avulso e <b><i>incluído na Coleção Completa</i></b>. Novo <b>Guia de Curiosidades</b>: todas as curiosidades das cartas reunidas em um só PDF, com uma folha para cada baralho de Trunfo e índice por tema. <b><i>Incluído na Coleção Completa</i></b>.</li>' +
     '<li><b>16/12/2026:</b> Trunfos novos: <b>Cobras 2</b> (Kit Bichos Selvagens), <b>Répteis 2</b> (Kit Bichos Selvagens), <b>Felinos 2</b> (Kit Bichos Selvagens), <b>Aranhas 2</b> (Kit Insetos e Aranhas), <b>Dinossauros 3</b> (Kit Dinossauros), <b>Animais do Deserto</b>, <b>Animais das Montanhas</b>, <b>Ursos e Lobos</b>, <b>Bichos Noturnos</b>, <b>Roedores e Coelhos</b>, <b>Tartarugas e Jabutis</b> e <b>Recordistas do Reino Animal</b> (Kit Bichos Selvagens), <b>Cometas e Asteroides</b> e <b>Estrelas e Constelações</b> (Kit Espaço), <b>Cachoeiras do Mundo</b> e <b>Cavernas e Grutas</b> (Kit Ciência e Terra) e <b>Ilhas do Mundo</b> (Kit Países do Mundo), com todas as atividades de cada baralho. Novo <b>Guia de Nós</b>: 20 nós passo a passo, do nó simples ao lais de guia, com desenhos de cada movimento, folha de conquistas e certificado de Mestre dos Nós. <b><i>Incluído no Desafio de Férias e na Coleção Completa</i></b>.</li>' +
     '<li><b>11/12/2026:</b> Trunfos novos: <b>Nuvens e Clima</b> e <b>Cogumelos e Fungos</b> (Kit Ciência e Terra); e <b>Dragões</b> (Kit Mitologia), com todas as atividades de cada baralho. Pintura e Curiosidade ganhou cinco categorias novas: <b>Aves</b> (Aves, Aves 2, Corujas e Aves de Rapina, Pássaros e Pássaros 2), <b>Pets e Fazenda</b> (Cães, Cães 2, Raças de Gatos, Raças de Cavalos e Animais da Fazenda), <b>Savana</b> (Safári Africano, Felinos, Primatas e Madagascar) <b>Insetos e Aranhas</b> (Insetos, Insetos 2, Insetos 3, Insetos 4 e Aranhas) e <b>Mar e Gelo</b> (Vida Marinha, Mamíferos Marinhos, Tubarões, Peixes, Peixes 2, Crustáceos e Moluscos, Animais do Ártico e Animais da Antártida). Com isso, todas as categorias de Pintura e Curiosidade estão disponíveis. Os temas de bichos ganharam <b>Infográficos</b>: uma página por bicho, com o que é, onde vive, os números da carta, a posição no ranking do Trunfo e uma comparação de tamanho e peso com uma criança de 8 anos. Quem tem a Coleção completa já recebe sem pagar de novo.</li>' +
