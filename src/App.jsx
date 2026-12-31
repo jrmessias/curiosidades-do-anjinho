@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS, BANDEIRAS, PRECO_BANDEIRAS, LINK_BANDEIRAS, XADREZ, PRECO_XADREZ, LINK_XADREZ,
+import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, MENU, PASSOS, REIMPRIMA, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS, BANDEIRAS, PRECO_BANDEIRAS, LINK_BANDEIRAS, XADREZ, PRECO_XADREZ, LINK_XADREZ,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -128,7 +128,17 @@ function Contato({ dlg }) {
 export default function App() {
   const dlg = useRef(null)
   const [rolou, setRolou] = useState(false)
-  useMotionValueEvent(useScroll().scrollY, 'change', (y) => setRolou(y > 20))
+  const [menu, setMenu] = useState(false)
+  const [ativa, setAtiva] = useState('')
+  useMotionValueEvent(useScroll().scrollY, 'change', (y) => {
+    setRolou(y > 20)
+    // secao do menu que esta logo abaixo do topo fixo (nenhuma quando a secao nao esta no menu)
+    const linha = innerHeight * 0.35
+    setAtiva(MENU.find(([id]) => {
+      const r = document.getElementById(id).getBoundingClientRect()
+      return r.top <= linha && r.bottom > linha
+    })?.[0] ?? '')
+  })
   const abrirContato = (e) => { e.preventDefault(); dlg.current.showModal() }
   return (
     <MotionConfig reducedMotion="user">
@@ -140,7 +150,11 @@ export default function App() {
               whileHover={{ rotate: 12, scale: 1.08 }} transition={mola} />
             Curiosidades do Anjinho
           </a>
-          <nav><a href="#como">Como funciona</a><a href="#kits">Kits</a><a href="#completa">Coleção completa</a><a href="#checklists">Checklists</a><a href="#faq">Dúvidas</a><a href="#contato" onClick={abrirContato}>Contato</a></nav>
+          <button className="abre-menu" aria-expanded={menu} aria-controls="menu" onClick={() => setMenu(!menu)}>{menu ? 'Fechar' : 'Menu'}</button>
+          <nav id="menu" className={menu ? 'aberto' : ''} onClick={() => setMenu(false)}>
+            {MENU.map(([id, nome]) => <a key={id} href={`#${id}`} aria-current={ativa === id ? 'location' : undefined}>{nome}</a>)}
+            <a href="#contato" onClick={abrirContato}>Contato</a>
+          </nav>
         </div>
       </header>
 
@@ -171,11 +185,20 @@ export default function App() {
 
       <section className="bloco" id="como">
         <div className="wrap">
-          <Cab rotulo="Como funciona" titulo="Do PDF à mesa da sala em minutos" texto="Sem aplicativo, sem tela e sem nada para instalar." />
+          <Cab rotulo="Como funciona" titulo="Do PDF à mesa da sala em minutos" texto="Jogos, desafios, livros para colorir, cadernos e checklists. Tudo em PDF, pronto para imprimir, sem nada para instalar." />
           <motion.div className="passos" variants={grupo} {...naTela}>
             {PASSOS.map(([t, d]) => (
               <motion.div className="passo" key={t} variants={item}><h3>{t}</h3><p>{d}</p></motion.div>
             ))}
+          </motion.div>
+          <motion.div className="reimprima" variants={grupo} {...naTela}>
+            <motion.div variants={item}>
+              <h3>O material é seu. Imprima de novo.</h3>
+              <p>Imprima quantas vezes quiser ou precisar, sem pagar outra vez. Baixe e guarde os PDFs: eles continuam com você.</p>
+            </motion.div>
+            <ul>
+              {REIMPRIMA.map(([t, d]) => <motion.li key={t} variants={item}><b>{t}</b>{d}</motion.li>)}
+            </ul>
           </motion.div>
         </div>
       </section>
