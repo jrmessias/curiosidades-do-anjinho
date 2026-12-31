@@ -1,6 +1,6 @@
 import { motion, AnimatePresence, MotionConfig, useScroll, useTransform, animate, useInView, useMotionValue, useMotionValueEvent } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
-import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS, BANDEIRAS, PRECO_BANDEIRAS, LINK_BANDEIRAS,
+import { KITS, COMPLETA, TRUNFO, PRECO_TRUNFO, LINK_TRUNFO, MATERIAIS, PASSOS, FAQ, PRECO_KIT, PRECO_COMPLETA, LINK_COMPLETA, brl, DESAFIO, PRECO_DESAFIO, LINK_DESAFIO, PERSONAGENS, PRECO_PERSONAGENS, COLORIR_CATEGORIAS, LINK_COLORIR_BRASIL, LINK_COLORIR_DINOS, LINK_COLORIR_REPTEIS, LINK_COLORIR_AVES, LINK_COLORIR_PETS, LINK_COLORIR_SAVANA, LINK_COLORIR_INSETOS, LINK_COLORIR_MAR, LINK_COLORIR_COLECAO, PRECO_COLORIR, PRECO_COLORIR_COLECAO, LINK_PERSONAGENS, BANDEIRAS, PRECO_BANDEIRAS, LINK_BANDEIRAS, XADREZ, PRECO_XADREZ, LINK_XADREZ,
   CHECKLISTS, PRECO_CHECKLISTS, PRECO_PACOTE_CHK, LINK_CHECKLISTS, WHATSAPP, WHATSAPP_MSG, WEB3FORMS_KEY, INSTAGRAM } from './dados.js'
 
 const img = (f) => `${import.meta.env.BASE_URL}img/${f}`
@@ -202,7 +202,7 @@ export default function App() {
               </motion.figure>
             ))}
           </motion.div>
-          <motion.p className="mais" variants={item} {...naTela}>E ainda: álbum de figurinhas, caça-palavras e labirintos, palavras cruzadas, flashcards, jogo da velha, ligue os pontos, minilivro, leitura, matemática, linha do tempo, calendário 2027, marcadores de página, quadro de recompensas e outras.</motion.p>
+          <motion.p className="mais" variants={item} {...naTela}>E ainda, conforme o tema: Quem é Quem?, Jogo das Famílias, Carta Quente, livro para colorir, livro de curiosidades, cubo de curiosidades, álbum de figurinhas, fichas, Minha Pesquisa, caça-palavras e labirintos, palavras cruzadas, flashcards, jogo da velha, ligue os pontos, comparação de tamanhos, minilivro, leitura, matemática, linha do tempo, calendário 2027, marcadores de página, etiquetas escolares e quadro de recompensas.</motion.p>
         </div>
       </section>
 
@@ -242,12 +242,14 @@ export default function App() {
                 <motion.li variants={item}><Contador ate={COMPLETA.baralhos} /> baralhos de Trunfo</motion.li>
                 <motion.li variants={item}><Contador ate={COMPLETA.atividades} /> atividades para imprimir</motion.li>
                 <motion.li variants={item}>As cartas <b>Volta ao Mundo em Bandeiras</b></motion.li>
+                <motion.li variants={item}>Os livros para colorir <b>Pintura e Curiosidade</b></motion.li>
+                <motion.li variants={item}>O <b>Xadrez do Anjinho</b>, com cartas, caderno e versão para celular</motion.li>
                 <motion.li variants={item}>O <b>Guia de Curiosidades</b>, com uma folha para cada baralho</motion.li>
                 <motion.li variants={item}>Novos materiais que entrarem na coleção</motion.li>
                 <motion.li variants={item}><b>Bônus:</b> Desafio de Férias e Guia de Nós</motion.li>
               </ul>
               <motion.div className="valor" variants={item}>
-                <span className="de">{brl(KITS.length * PRECO_KIT)} nos kits separados</span>
+                <span className="de">{brl(KITS.length * PRECO_KIT + PRECO_BANDEIRAS + PRECO_XADREZ + PRECO_DESAFIO)} comprando separado</span>
                 <motion.span className="por" initial={{ scale: 0.6, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }}
                   viewport={{ once: true }} transition={{ type: 'spring', stiffness: 300, damping: 12, delay: 0.4 }}>{brl(PRECO_COMPLETA)}</motion.span>
               </motion.div>
@@ -273,7 +275,7 @@ export default function App() {
               <ul>
                 {DESAFIO.map((t) => <motion.li key={t} variants={item}>{t}</motion.li>)}
               </ul>
-              <motion.p variants={item}><b>Grátis para quem leva a Coleção Completa.</b></motion.p>
+              <motion.p variants={item}><b>O Desafio e o Guia de Nós são grátis para quem leva a Coleção Completa.</b> A Fábrica de Personagens vem só aqui ou avulsa.</motion.p>
               <motion.div className="valor" variants={item}>
                 <span className="por">{brl(PRECO_DESAFIO)}</span>
               </motion.div>
@@ -286,6 +288,37 @@ export default function App() {
               initial={{ x: 40, opacity: 0 }} whileInView={{ x: 0, opacity: 1 }}
               viewport={{ once: true }} transition={{ ...mola, delay: 0.2 }} />
           </motion.div>
+        </div>
+      </section>
+
+      <section className="bloco checklists" id="xadrez">
+        <div className="wrap">
+          <div className="chk">
+            <motion.div variants={grupo} {...naTela}>
+              <motion.div className="rotulo" variants={item}>Novo · Xadrez</motion.div>
+              <motion.h2 variants={item}>Xadrez do Anjinho</motion.h2>
+              <motion.p variants={item}>O primeiro xeque-mate a gente não esquece. As crianças conhecem cada peça, resolvem desafios curtos e avançam de nível, do passo do peão ao roque. A resposta vem com o porquê, então dá para aprender junto, mesmo que você nunca tenha jogado.</motion.p>
+              <motion.ul className="tags" variants={item}>
+                {XADREZ.map((t) => <li key={t}>{t}</li>)}
+              </motion.ul>
+              <motion.p className="obs" variants={item}>São três jeitos de usar: cartas com a resposta no verso, caderno para escrever e uma versão para o celular, com botões. Vem com tabuleiro e peças para montar, caixa, quadro de progresso e certificado. <b>Já vem dentro da Coleção Completa.</b></motion.p>
+              <motion.div className="completo" variants={item}>
+                <div>
+                  <b>Xadrez do Anjinho</b>
+                  <span>Cartas, caderno e versão para celular em PDF</span>
+                </div>
+                <div className="preco">{brl(PRECO_XADREZ)}</div>
+                {temLink(LINK_XADREZ) ? <motion.a className="btn btn-roxo" href={LINK_XADREZ} whileTap={{ scale: 0.96 }}>Quero o xadrez</motion.a> : <EmBreve />}
+              </motion.div>
+            </motion.div>
+            <motion.div className="folhas" variants={grupo} {...naTela}>
+              {[['capa', 'Capa do Xadrez do Anjinho'], ['frente', 'Carta de desafio de xeque-mate com torre e cavalo'],
+                ['verso', 'Verso da carta, com a resposta e o porquê'], ['caderno', 'Página do caderno com quatro desafios']].map(([f, alt], i) => (
+                <motion.img key={f} src={img(`xz-${f}.jpg`)} alt={alt} loading="lazy" variants={item}
+                  style={{ rotate: [-4, 3, -2, 4][i] }} whileHover={{ rotate: 0, scale: 1.05, zIndex: 2 }} transition={mola} />
+              ))}
+            </motion.div>
+          </div>
         </div>
       </section>
 
@@ -361,7 +394,7 @@ export default function App() {
               <motion.ul className="tags" variants={item}>
                 {COLORIR_CATEGORIAS.map((t) => <li key={t}>{t}</li>)}
               </motion.ul>
-              <motion.p className="obs" variants={item}>Traço preto, pronto para pintar com lápis, giz ou canetinha. Imprima quantas vezes quiser. <b>Todas as categorias já estão disponíveis: Bichos do Brasil, Dinossauros, Répteis e Anfíbios, Aves, Pets e Fazenda, Savana, Insetos e Aranhas e Mar e Gelo.</b></motion.p>
+              <motion.p className="obs" variants={item}>Traço preto, pronto para pintar com lápis, giz ou canetinha. Imprima quantas vezes quiser. <b>Os livros já vêm dentro da Coleção Completa e dos kits de bichos.</b> <b>Todas as categorias já estão disponíveis: Bichos do Brasil, Dinossauros, Répteis e Anfíbios, Aves, Pets e Fazenda, Savana, Insetos e Aranhas e Mar e Gelo.</b></motion.p>
               <motion.div className="completo destaque" variants={item}>
                 <div>
                   <b>Coleção completa</b>
