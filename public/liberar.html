@@ -41,7 +41,7 @@ small{display:block;margin-top:16px;color:#5b5470;font-size:15px}
 // chave do link (?p=...) -> nome do produto; chave desconhecida mantém o texto genérico
 const NOMES = new Map([
   ['completo', 'a Coleção Completa'], ['desafio', 'o Desafio de Férias'], ['trunfo', 'a Coleção Trunfo'],
-  ['pintura', 'o Pintura e Curiosidade'], ['checklists', 'os Checklists'],
+  ['pintura', 'a Coleção Completa de Pintura e Curiosidade'], ['checklists', 'o Checklists Completo'],
   ['personagens', 'a Fábrica de Personagens'], ['bandeiras', 'o Volta ao Mundo em Bandeiras'], ['xadrez', 'o Xadrez do Anjinho'],
 ])
 const nome = NOMES.get(new URLSearchParams(location.search).get('p'))
