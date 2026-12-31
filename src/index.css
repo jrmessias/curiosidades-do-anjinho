@@ -22,12 +22,17 @@ h2{font-size:clamp(30px,5vw,46px)}
 
 /* topo */
 .topo{position:sticky;top:0;z-index:40;background:var(--roxo-esc);color:var(--creme);transition:background .3s,box-shadow .3s}
-.topo.rolou{background:rgba(58,37,128,.55);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 20px rgba(26,18,48,.18)}
-section[id]{scroll-margin-top:72px}
-.topo .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.topo.rolou{background:rgba(58,37,128,.9);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 6px 20px rgba(26,18,48,.18)}
+section[id]{scroll-margin-top:106px}
+.topo .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:106px}
 .marca{font-family:"Parque",sans-serif;font-size:24px;text-decoration:none;display:flex;align-items:center;gap:12px}
 .marca img{width:52px;height:52px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
-.topo nav a{text-decoration:none;margin-left:22px;font-weight:700;font-size:15px;opacity:.9}
+.topo nav{display:flex;gap:18px;white-space:nowrap}
+.topo nav a{text-decoration:none;padding:5px 0;font-weight:700;font-size:14px;opacity:.92}
+.topo nav a:hover{opacity:1;color:var(--ouro)}
+.topo nav a[aria-current]{opacity:1;color:var(--ouro);box-shadow:0 3px 0 var(--ouro)}
+.abre-menu{display:none;min-height:44px;padding:0 18px;border:2px solid rgba(244,234,213,.6);border-radius:999px;background:transparent;color:inherit;font:900 15px "Lato",sans-serif;cursor:pointer}
+:is(.topo a,.abre-menu):focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
 
 /* hero */
 .hero{background:radial-gradient(circle at 75% 45%,#7c5ce0,var(--roxo) 45%,var(--roxo-esc));color:var(--creme);overflow:hidden;position:relative}
@@ -67,6 +72,12 @@ section.bloco{padding:84px 0}
 .passo:before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--roxo);color:var(--creme);font-family:"Parque",sans-serif;font-size:24px;margin-bottom:16px}
 .passo h3{font-size:24px;margin-bottom:8px}
 .passo p{margin:0;color:var(--suave)}
+
+.reimprima{margin-top:22px;display:grid;grid-template-columns:1fr 1.7fr;gap:36px;align-items:center;background:var(--roxo-esc);color:var(--creme);border-radius:20px;padding:36px 34px}
+.reimprima h3{font-size:32px;margin-bottom:12px}
+.reimprima p{margin:0}
+.reimprima ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
+.reimprima b{display:block;font-family:"Parque",sans-serif;font-size:21px;line-height:1.2;color:var(--ouro);margin-bottom:4px}
 
 /* materiais */
 .materiais{background:linear-gradient(180deg,#fff 0%,#fff 55%,#fbf5e6 100%)}
@@ -202,15 +213,26 @@ footer a{color:var(--ouro)}
 .fim p{opacity:.9;margin:0 auto 30px;max-width:560px}
 footer{background:#1a1230;color:rgba(244,234,213,.85);text-align:center;font-size:14px;padding:26px 20px}
 
+@media (max-width:1140px){
+  section[id]{scroll-margin-top:72px}
+  .topo .wrap{flex-direction:row;justify-content:space-between;height:72px}
+  .abre-menu{display:block}
+  .topo nav{display:none}
+  .topo nav.aberto{display:grid;gap:0;position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - 72px);overflow:auto;padding:6px 20px 16px;background:var(--roxo-esc);box-shadow:0 14px 24px rgba(26,18,48,.35)}
+  .topo nav a[aria-current]{box-shadow:inset 4px 0 0 var(--ouro);padding-left:14px!important}
+  .topo nav.aberto a{padding:12px 0;font-size:17px;border-top:1px solid rgba(244,234,213,.16)}
+}
 @media (max-width:960px){
+  .reimprima{grid-template-columns:1fr;gap:24px}
   .kits{grid-template-columns:repeat(2,1fr)}
   .chk{grid-template-columns:1fr;gap:36px}
   .oferta{grid-template-columns:1fr;padding:36px 26px}
 }
 @media (max-width:760px){
   body{font-size:16px}
-  .topo nav{display:none}
-  .marca{font-size:21px;gap:10px}
+  .marca{font-size:19px;gap:8px;line-height:1.1}
+  .reimprima{padding:28px 24px}
+  .reimprima ul{grid-template-columns:1fr;gap:16px}
   .marca img{width:44px;height:44px}
   .hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}
   .leque{height:300px;order:-1}
