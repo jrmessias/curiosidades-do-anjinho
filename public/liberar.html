@@ -46,7 +46,7 @@ const NOMES = new Map([
 ])
 const nome = NOMES.get(new URLSearchParams(location.search).get('p'))
 if (nome) document.getElementById('produto').textContent = nome
-const msg = `Olá! Comprei ${nome || 'um material'} e quero liberar o acesso.\nMeu Gmail: \nE-mail usado na compra: `
+const msg = `(GOD) Olá! Comprei ${nome || 'um material'} e quero liberar o acesso.\nMeu Gmail: \nE-mail usado na compra: `
 document.getElementById('zap').href = 'https://wa.me/5549988198409?text=' + encodeURIComponent(msg)
 </script>
 </body>
