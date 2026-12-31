@@ -169,7 +169,7 @@ export default function App() {
               <motion.a className="btn btn-ouro" href="#kits" whileTap={{ scale: 0.96 }}>Escolher um kit</motion.a>
               <motion.a className="btn btn-claro" href="#completa" whileTap={{ scale: 0.96 }}>Coleção completa · {brl(PRECO_COMPLETA)}</motion.a>
             </motion.div>
-            <motion.div className="selos" variants={item}><span>Imprima quantas vezes quiser</span><span>Dados reais e curiosidades</span><span>Acesso na hora</span><span>Novos materiais sempre</span></motion.div>
+            <motion.div className="selos" variants={item}><span>Imprima quantas vezes quiser</span><span>Dados reais e curiosidades</span><span>Acesso por e-mail</span><span>Novos materiais sempre</span></motion.div>
           </motion.div>
           <Leque />
         </div>

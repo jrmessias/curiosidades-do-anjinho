@@ -275,7 +275,7 @@ export const MENU = [
 
 export const PASSOS = [
     ['Escolha o material', 'Trunfo, atividades, xadrez, bandeiras, livros para colorir, caderno de desenho ou checklists. Leve só o que seus filhos amam ou a Coleção Completa.'],
-    ['Imprima em casa', 'Você recebe o acesso no e-mail logo depois do pagamento. Baixe os PDFs e imprima em papel comum ou mais grosso, na sua impressora ou numa copiadora.'],
+    ['Imprima em casa', 'Depois do pagamento, você recebe por e-mail as instruções de acesso. Baixe os PDFs e imprima em papel comum ou mais grosso, na sua impressora ou numa copiadora.'],
     ['Aproveitem juntos', 'Uma rodada de Trunfo depois do jantar, um desafio de xadrez no fim de semana, um desenho para pintar na viagem. Curiosidade que vira conversa.'],
 ]
 
@@ -287,7 +287,7 @@ export const REIMPRIMA = [
 ]
 
 export const FAQ = [
-    ['Como recebo os materiais?', 'Logo depois do pagamento você recebe o acesso por e-mail. Os arquivos são PDFs prontos para baixar e imprimir.'],
+    ['Como recebo os materiais?', 'Depois do pagamento, você recebe um e-mail com o acesso. Os kits, o Xadrez, o Volta ao Mundo e a Fábrica de Personagens abrem direto pelo link. A Coleção Completa, a Coleção Trunfo, o Desafio de Férias, o Pintura e Curiosidade e os Checklists são liberados somente para o seu Gmail, por motivos de segurança: você nos envia o endereço pelo WhatsApp e recebe o convite da pasta no Google Drive. Os arquivos são PDFs prontos para baixar e imprimir.'],
     ['Preciso de impressora especial?', 'Não. Uma impressora comum em papel A4 resolve. Para as cartas durarem mais, use papel mais grosso (180 g) ou plastifique. Você também pode imprimir numa copiadora.'],
     ['Para qual idade é indicado?', 'A partir de 6 anos. Os menores brincam de bingo, memória e dominó com a ajuda de um adulto. Os maiores jogam Trunfo, quiz e trilha sozinhos ou com a família, e muitos adultos entram no jogo também.'],
     ['Posso imprimir mais de uma vez?', 'Sim. Imprima quantas vezes quiser para uso da sua família, por exemplo se uma carta rasgar ou se chegar um irmão.'],
