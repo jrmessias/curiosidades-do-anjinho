@@ -287,7 +287,7 @@ export const REIMPRIMA = [
 ]
 
 export const FAQ = [
-    ['Como recebo os materiais?', 'Depois do pagamento, você recebe um e-mail com o acesso. Os kits, o Xadrez, o Volta ao Mundo e a Fábrica de Personagens abrem direto pelo link. A Coleção Completa, a Coleção Trunfo, o Desafio de Férias, o Pintura e Curiosidade e os Checklists são liberados somente para o seu Gmail, por motivos de segurança: você nos envia o endereço pelo WhatsApp e recebe o convite da pasta no Google Drive. Os arquivos são PDFs prontos para baixar e imprimir.'],
+    ['Como recebo os materiais?', 'Depois do pagamento, você recebe um e-mail com o acesso. Os kits abrem direto pelo link. Os outros materiais são liberados somente para o seu Gmail, por motivos de segurança: você nos envia o endereço pelo WhatsApp e recebe o convite da pasta no Google Drive. Os arquivos são PDFs prontos para baixar e imprimir.'],
     ['Preciso de impressora especial?', 'Não. Uma impressora comum em papel A4 resolve. Para as cartas durarem mais, use papel mais grosso (180 g) ou plastifique. Você também pode imprimir numa copiadora.'],
     ['Para qual idade é indicado?', 'A partir de 6 anos. Os menores brincam de bingo, memória e dominó com a ajuda de um adulto. Os maiores jogam Trunfo, quiz e trilha sozinhos ou com a família, e muitos adultos entram no jogo também.'],
     ['Posso imprimir mais de uma vez?', 'Sim. Imprima quantas vezes quiser para uso da sua família, por exemplo se uma carta rasgar ou se chegar um irmão.'],
